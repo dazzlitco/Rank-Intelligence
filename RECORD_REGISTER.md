@@ -1161,3 +1161,54 @@ Maintained by: Muse, for the user
 - Reference: photo hero -> clients -> benefits (6) -> awards band -> challenges (8) -> why-us (6) -> tabbed cases -> process -> testimonials -> growth prose -> industries -> solutions -> quote -> locations -> FAQ (9) -> lead form -> Ask-AI; no pricing. RI build follows it (why-us before cases, as on the reference): hero (generated svc3-ecdev-hero.webp) -> clients -> benefits (6) -> awards band -> challenges (8) -> why-us (6) -> Our Work -> process (4) -> testimonials -> growth (generated svc3-ecdev-growth.webp) -> industries -> solutions -> quote -> locations -> FAQ (6) -> Ask-AI -> lead form. 17 sections.
 - Verified: balanced, 1 H1, zero dead links; pushed as head 6b85b6fa; live byte-parity exact (3,449,350 bytes).
 - Batch state: services v3 batch 4 (pages 31-40 of the list) is COMPLETE — Website Design, Website Design Packages, Website Development, WordPress Development, WooCommerce Development, Shopify Development, Magento Development, Webflow Development, Wix Development, E-commerce Development. 40 of 57 service pages are now v3; 17 remain on v2 (list items 41-55) for later batches on the user's direction.
+
+### R-212 — 2026-11-28 — /website-redesign-services/ rebuilt v3
+
+- Reference: photo hero -> clients -> benefits (6) -> awards banner -> challenges (8) -> cases -> why-us (6) -> testimonials -> process -> plans (4 tiers, no prices) -> growth prose -> industries -> solutions -> quote -> locations -> FAQ (6) -> lead form -> Ask-AI. RI build follows it: hero (generated svc3-redesign-hero.webp) -> clients -> benefits (6) -> awards band -> challenges (8, redesign-themed) -> Our Work -> why-us (6) -> testimonials -> process (4) -> plans (4 RI tiers: Refresh / Redesign / Redesign + Replatform / Custom, no prices) -> growth (generated svc3-redesign-growth.webp) -> industries -> solutions -> quote -> locations -> FAQ (6) -> Ask-AI -> lead form. 18 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head c76df564; live byte-parity exact (3,314,574 bytes). First push was interrupted by a service restart; live check showed the old v2 page (208,358 bytes), push retried and landed.
+
+### R-213 — 2026-11-28 — /website-speed-optimization-services/ rebuilt v3
+
+- Reference: centred FORM hero + stats band -> logo grid -> benefits (6) -> awards band -> services accordion (4) -> tabbed cases -> tabbed testimonials -> why-it-matters accordion (4) -> industries carousel -> solutions (9 on ref) -> locations -> FAQ (6) -> lead form -> Ask-AI; NO pricing, NO standalone process section, NO quote block, NO growth prose. RI build follows it: centred hero (RI pattern, buttons to the lead form) -> clients -> benefits (6) -> awards band -> services accordion (SVC process 4 as rows) -> Our Work -> testimonials -> why-it-matters accordion (4) -> industries -> solutions -> locations -> FAQ (6) -> Ask-AI -> lead form. 14 sections. No images generated (centred hero, no growth section).
+- Verified: balanced, 1 H1, zero dead links; pushed as head c1891fbd; live byte-parity exact (2,253,444 bytes).
+
+### R-214 — 2026-11-28 — /core-web-vitals-services/ rebuilt v3
+
+- Reference uses the LEAN template: photo hero -> 6 stat cards -> awards row (7) -> intro accordion (2) -> 18-logo grid -> services accordion (3) -> single testimonial -> prose with bullets -> 3 case cards -> standalone CTA band -> why-us accordion (4) -> 18-tile platforms grid -> FAQ (3) -> Ask-AI; NO pricing/process/industries/locations/lead-form section (RI keeps its standard lead form at page end, as on R-185/R-210). RI build follows it: hero (generated svc3-cwv-hero.webp) -> 6 RI stat cards -> awards band -> metrics accordion (3) -> clients -> services accordion (6 included) -> single quote -> growth (generated svc3-cwv-growth.webp) -> 3 case cards + CTA band -> why-us accordion (4) -> platforms grid (12 wordmark tiles) -> FAQ (4) -> Ask-AI -> lead form. 15 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head 5b7594c4; live byte-parity exact (2,288,363 bytes).
+
+### R-215 — 2026-11-29 — /website-migration-services/ rebuilt v3
+
+- Reference: photo hero -> clients -> benefits (6) -> challenges (8) -> awards band (between challenges and why-us on the ref) -> why-us (6) -> cases -> process -> testimonials -> growth prose -> industries -> solutions -> quote -> locations -> FAQ (6) -> lead form -> Ask-AI; no pricing. RI build follows it: hero (generated svc3-mig-hero.webp) -> clients -> benefits (6) -> challenges (8, migration-themed) -> awards band -> why-us (6) -> Our Work -> process (4) -> testimonials -> growth (generated svc3-mig-growth.webp) -> industries -> solutions -> quote -> locations -> FAQ (6) -> Ask-AI -> lead form. 17 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head 362f9953; live byte-parity exact (3,579,347 bytes). Push history: the first push attempt (2026-11-28 ~23:44 PST) expired at the approval gate (approval_expired — the card was not tapped in time, nothing was pushed); the user approved with "push it" on 2026-11-29 02:33 PST and the retry landed immediately.
+
+### R-216 — 2026-11-29 — /shopify-migration-services/ rebuilt v3
+
+- Reference uses the LEAN accordion-heavy template: photo hero -> intro prose -> 6 stat cards -> awards row (7) -> reasons accordion (4) -> 18-logo grid -> why-choose with single testimonial -> services accordion (5) -> 3 case cards + CTA -> process accordion (7) -> 18-tile platforms grid -> benefits accordion (4) -> challenges accordion (3) -> related-services bars (9) -> FAQ (4) -> Ask-AI; NO pricing/industries/locations/lead-form section (RI keeps its standard lead form at page end). RI build follows it: hero (generated svc3-shopmig-hero.webp) -> intro prose -> 6 RI stat cards -> awards band -> why-Shopify accordion (4) -> clients -> single quote -> what-we-do accordion (6) -> 3 case cards + button -> process accordion (4) -> platforms grid (8 source-platform tiles) -> benefits accordion (4) -> challenges accordion (3) -> FAQ (4) -> Ask-AI -> lead form. 16 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head 4695e5c4; live byte-parity exact (1,668,476 bytes).
+
+### R-217 — 2026-11-29 — /ecommerce-migration-services/ rebuilt v3
+
+- Reference: photo hero -> clients -> benefits (6) -> challenges (8) -> cases -> why-us (6) -> testimonials -> process -> growth prose -> industries -> solutions -> quote -> locations -> FAQ (5) -> lead form -> Ask-AI; NO pricing and NO standalone awards band (award logos appear only inside the hero on the ref). RI build follows it: hero (generated svc3-ecmig-hero.webp) -> clients -> benefits (6) -> challenges (8) -> Our Work -> why-us (6) -> testimonials -> process (4) -> growth (generated svc3-ecmig-growth.webp; deliverables as checklist) -> industries -> solutions -> quote -> locations -> FAQ (5) -> Ask-AI -> lead form. 16 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head 6ed2f0f0; live byte-parity exact (3,413,946 bytes).
+
+### R-218 — 2026-11-29 — /website-maintenance-services/ rebuilt v3
+
+- Reference: photo hero -> clients -> benefits (6) -> awards banner -> challenges (8) -> cases -> process -> why-us (6) -> testimonials -> growth (intro + 4 subsections) -> industries -> solutions -> quote -> locations -> FAQ (9 on ref) -> lead form -> Ask-AI; no pricing. RI build follows it: hero (generated svc3-maint-hero.webp) -> clients -> benefits (6) -> awards band -> challenges (8) -> Our Work -> process (4) -> why-us (6) -> testimonials -> growth blocks (4 sub-blocks + generated svc3-maint-growth.webp photo below) -> industries -> solutions -> quote -> locations -> FAQ (6) -> Ask-AI -> lead form. 17 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head d8226d66; live byte-parity exact (3,277,094 bytes).
+
+### R-219 — 2026-11-29 — /logo-design-services/ rebuilt v3
+
+- Reference uses the LEAN template: full-bleed photo hero (dark overlay, 3 checkmark bullets, rating badges) -> prose/about -> 6 stat cards -> 7-image awards row -> why-us accordion (6) -> 18-logo grid -> single split testimonial -> process accordion (7) -> 3 case cards -> standalone CTA row -> FAQ (5) -> lead form -> Ask-AI + stats band; NO pricing/industries/solutions/locations. RI build follows it: hero (generated svc3-logo-hero.webp) -> intro prose -> 6 RI stat cards -> awards band -> why-us accordion (6 included) -> clients -> single quote -> process accordion (4) -> 3 case cards -> CTA band (imported homepage component) -> FAQ (5) -> Ask-AI -> lead form. 13 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head 613fddd2; live byte-parity exact (1,739,054 bytes).
+
+### R-220 — 2026-11-29 — /conversion-rate-optimization/ rebuilt v3
+
+- Reference: photo hero -> clients -> benefits (6) -> awards banner -> challenges (8) -> why-us (6) -> cases -> process -> testimonials -> growth prose -> industries -> solutions -> quote -> locations -> FAQ (9 on ref) -> lead form -> Ask-AI; no pricing. RI build follows it: hero (generated svc3-cro-hero.webp) -> clients -> benefits (6) -> awards band -> challenges (8) -> why-us (6) -> Our Work -> process (4) -> testimonials -> growth (generated svc3-cro-growth.webp) -> industries -> solutions -> quote -> locations -> FAQ (6) -> Ask-AI -> lead form. 17 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head 6d3ff3a3; live byte-parity exact (3,360,798 bytes).
+
+### R-221 — 2026-11-29 — /pay-per-click-ppc-services/ rebuilt v3 — batch of 10 COMPLETE
+
+- Reference: photo hero -> clients -> benefits (6) -> awards photo band -> challenges (8) -> cases -> why-us (6) -> testimonials -> process -> growth prose -> industries -> solutions -> quote -> locations -> FAQ (7 on ref) -> lead form -> Ask-AI; no pricing. RI build follows it: hero (generated svc3-ppc-hero.webp) -> clients -> benefits (6) -> awards band -> challenges (8) -> Our Work -> why-us (6) -> testimonials -> process (4) -> growth (generated svc3-ppc-growth.webp) -> industries -> solutions -> quote -> locations -> FAQ (6) -> Ask-AI -> lead form. 17 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head 3cbfe1d9; live byte-parity exact (3,469,961 bytes). First push was interrupted by a service restart; live check showed the old v2 page (208,991 bytes), push retried and landed.
+- Batch state: services v3 batch 5 (pages 41-50 of the list) is COMPLETE — Website Redesign, Website Speed Optimization, Core Web Vitals, Website Migration, Shopify Migration, E-commerce Migration, Website Maintenance, Logo Design, Conversion Rate Optimization, Pay-Per-Click (PPC). 50 of 57 service pages are now v3; 7 list entries remain — items 51-55 (seo-consultants, seo-contract-staffing and three more) plus items 56/57, which are stale (converted to the Pakistan pages in R-110).
