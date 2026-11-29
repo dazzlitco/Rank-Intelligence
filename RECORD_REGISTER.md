@@ -1110,3 +1110,54 @@ Maintained by: Muse, for the user
 - Reference: centred FORM hero + stats band; TWO prose sections; a features accordion (8) between why-us and process; NO pricing, NO quote block, NO awards band. RI build follows it: centred hero (RI pattern) -> clients -> benefits (6) -> challenges (8, ASO-themed) -> Our Work -> intro prose -> testimonials -> growth (generated svc3-aso-growth.webp) -> why-us (6) -> features accordion (8) -> process (4) -> industries -> solutions -> locations -> FAQ (6) -> Ask-AI -> lead form. 17 sections.
 - Verified: balanced, 1 H1, zero dead links; pushed as head 0894501e; live byte-parity exact (2,670,970 bytes).
 - Batch state: services v3 batch 3 (pages 21-30 of the list) is COMPLETE — Shopify SEO, WordPress SEO, Amazon SEO, SEO Services for Amazon, YouTube SEO, Mobile SEO, AI SEO, LLM SEO, SaaS SEO, ASO. 30 of 57 service pages are now v3; 27 remain on v2 (list items 31-55) for later batches on the user's direction.
+
+### R-202 — 2026-11-28 — /website-design-services/ rebuilt v3 — services v3 batch 4 starts
+
+- Reference: centred FORM hero + stats band -> clients -> benefits (6) -> challenges (8) -> why-us (6) -> cases -> process -> testimonials -> growth prose -> industries -> solutions -> quote -> locations -> FAQ (7) -> lead form -> Ask-AI; NO pricing, NO awards band. (First inventory attempt hit a site-wide 403 in Environment 1; completed on Environment 2.) RI build: centred hero (RI pattern) -> clients -> benefits (6) -> challenges (8, design-themed) -> why-us (6) -> Our Work -> process (4) -> testimonials -> growth (generated svc3-wdesign-growth.webp) -> industries -> solutions -> quote -> locations -> FAQ (6) -> Ask-AI -> lead form. 16 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head 5f698e1a; live byte-parity exact (2,646,027 bytes).
+
+### R-203 — 2026-11-28 — /website-design-packages/ rebuilt v3
+
+- Reference: photo hero -> clients -> benefits (6) -> awards band -> plans (4 tiers, no prices) -> process -> why-us (6) -> growth prose -> tabbed cases -> testimonials -> second prose section -> industries -> solutions -> quote -> locations -> FAQ (4) -> lead form -> Ask-AI; NO challenges accordion. RI build follows it: hero (generated svc3-wpack-hero.webp) -> clients -> benefits (6) -> awards band -> plans (4 RI tiers: Launch / Growth / E-commerce / Custom) -> process (4) -> why-us (6) -> growth (generated svc3-wpack-growth.webp) -> Our Work -> testimonials -> tailored prose -> industries -> solutions -> quote -> locations -> FAQ (4) -> Ask-AI -> lead form. 18 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head d0205713; live byte-parity exact (3,309,469 bytes).
+
+### R-204 — 2026-11-28 — /website-development-services/ rebuilt v3
+
+- Reference: photo hero -> clients -> benefits (6) -> challenges (8) -> why-us (6) -> cases -> process -> testimonials -> growth split with 4 stacked sub-blocks -> industries -> solutions -> quote -> locations -> FAQ (6) -> lead form -> Ask-AI; NO pricing, NO awards band. RI build follows it: hero (generated svc3-wdev-hero.webp) -> clients -> benefits (6) -> challenges (8, dev-themed) -> why-us (6) -> Our Work -> process (4) -> testimonials -> growth as 4 stacked sub-blocks (speed / security / structure / maintainability) -> industries -> solutions -> quote -> locations -> FAQ (6) -> Ask-AI -> lead form. 16 sections.
+- Push note: the first push was interrupted by a service restart; a live check showed the old v2 page (208,128 bytes), the push was retried and landed. Verified: balanced, 1 H1, zero dead links; final head 1b3aecc1; live byte-parity exact (2,714,497 bytes).
+
+### R-205 — 2026-11-28 — /wordpress-development-services/ rebuilt v3
+
+- Reference: photo hero -> clients -> benefits (6) -> awards band -> challenges (10) -> tabbed cases -> why-us (6) -> testimonials -> process -> growth prose -> industries -> solutions -> quote -> locations -> FAQ (8) -> lead form -> Ask-AI; no pricing. RI build follows it, including the 10-item challenges accordion (WordPress-themed): hero (generated svc3-wpdev-hero.webp) -> clients -> benefits (6) -> awards band -> challenges (10) -> Our Work -> why-us (6) -> testimonials -> process (4) -> growth (generated svc3-wpdev-growth.webp) -> industries -> solutions -> quote -> locations -> FAQ (6) -> Ask-AI -> lead form. 17 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head 77ca3bc2; live byte-parity exact (3,437,116 bytes).
+
+### R-206 — 2026-11-28 — /woocommerce-development-services/ rebuilt v3
+
+- Reference: photo hero -> clients -> benefits (6) -> awards band -> challenges (8) -> why-us (6) -> cases -> process -> testimonials -> growth prose -> industries -> solutions -> quote -> locations -> FAQ (5) -> lead form -> Ask-AI; no pricing. RI build follows it (why-us before cases, as on the reference): hero (generated svc3-woo-hero.webp) -> clients -> benefits (6) -> awards band -> challenges (8, store-themed) -> why-us (6) -> Our Work -> process (4) -> testimonials -> growth (generated svc3-woo-growth.webp) -> industries -> solutions -> quote -> locations -> FAQ (5) -> Ask-AI -> lead form. 17 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head 0059ca9c; live byte-parity exact (3,316,304 bytes).
+
+### R-207 — 2026-11-28 — /shopify-development-services/ rebuilt v3
+
+- Reference: photo hero -> clients -> benefits (6) -> awards band -> challenges (10, heading left-aligned there) -> tabbed cases -> process -> testimonials -> why-us (6) -> migration prose -> industries -> solutions -> quote -> locations -> FAQ (8) -> lead form -> Ask-AI; no pricing. RI build follows the flow with RI's centred headings: hero (generated svc3-shopdev-hero.webp) -> clients -> benefits (6) -> awards band -> challenges (8) -> Our Work -> process (4) -> testimonials -> why-us (6) -> growth (generated svc3-shopdev-growth.webp) -> industries -> solutions -> quote -> locations -> FAQ (6) -> Ask-AI -> lead form. 17 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head 42f047ac; live byte-parity exact (3,330,984 bytes).
+
+### R-208 — 2026-11-28 — /magento-development-services/ rebuilt v3
+
+- Reference: photo hero -> clients -> benefits (6) -> awards banner -> challenges (8) -> why-us (6) -> cases -> process -> testimonials -> growth prose -> industries -> solutions -> quote -> locations -> FAQ (7) -> lead form -> Ask-AI; no pricing. RI build follows it (why-us before cases, as on the reference): hero (generated svc3-mag-hero.webp) -> clients -> benefits (6) -> awards band -> challenges (8, catalogue-themed) -> why-us (6) -> Our Work -> process (4) -> testimonials -> growth (generated svc3-mag-growth.webp) -> industries -> solutions -> quote -> locations -> FAQ (6) -> Ask-AI -> lead form. 17 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head 21fcb8fd; live byte-parity exact (3,503,594 bytes).
+
+### R-209 — 2026-11-28 — /webflow-development-services/ rebuilt v3
+
+- Reference: photo hero -> clients -> benefits (6) -> awards band -> challenges (8) -> why-us (6) -> cases -> process -> testimonials -> growth prose -> industries -> solutions -> quote -> locations -> FAQ (6) -> lead form -> Ask-AI; no pricing. RI build follows it (why-us before cases, as on the reference): hero (generated svc3-wf-hero.webp) -> clients -> benefits (6) -> awards band -> challenges (8, build-themed) -> why-us (6) -> Our Work -> process (4) -> testimonials -> growth (generated svc3-wf-growth.webp) -> industries -> solutions -> quote -> locations -> FAQ (6) -> Ask-AI -> lead form. 17 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head b427cfd1; live byte-parity exact (3,385,718 bytes).
+
+### R-210 — 2026-11-28 — /wix-development-services/ rebuilt v3
+
+- Reference uses a DIFFERENT, leaner template (like /seo-content-writing-services/): illustration hero with rating badges -> left-aligned intro prose -> 6 stat cards -> 7-image awards row -> benefits accordion (7) -> additional-services accordion (5) -> static 18-logo grid -> single split testimonial -> process accordion -> 3 featured case cards -> technology accordion (6) -> FAQ (4) -> Ask-AI; NO industries/solutions/locations/pricing and no lead-form section in its flow (RI keeps its standard lead form at page end, as on R-185). RI build follows it: photo hero (generated svc3-wix-hero.webp) -> intro prose -> 6 RI stat cards -> awards band -> benefits accordion (6) -> more-services accordion (5) -> clients -> single quote -> process (4) -> 3 case cards + button -> platform accordion (6) -> FAQ (4) -> Ask-AI -> lead form. 14 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head 29a88784; live byte-parity exact (1,758,024 bytes).
+
+### R-211 — 2026-11-28 — /ecommerce-development-services/ rebuilt v3 — batch of 10 COMPLETE
+
+- Reference: photo hero -> clients -> benefits (6) -> awards band -> challenges (8) -> why-us (6) -> tabbed cases -> process -> testimonials -> growth prose -> industries -> solutions -> quote -> locations -> FAQ (9) -> lead form -> Ask-AI; no pricing. RI build follows it (why-us before cases, as on the reference): hero (generated svc3-ecdev-hero.webp) -> clients -> benefits (6) -> awards band -> challenges (8) -> why-us (6) -> Our Work -> process (4) -> testimonials -> growth (generated svc3-ecdev-growth.webp) -> industries -> solutions -> quote -> locations -> FAQ (6) -> Ask-AI -> lead form. 17 sections.
+- Verified: balanced, 1 H1, zero dead links; pushed as head 6b85b6fa; live byte-parity exact (3,449,350 bytes).
+- Batch state: services v3 batch 4 (pages 31-40 of the list) is COMPLETE — Website Design, Website Design Packages, Website Development, WordPress Development, WooCommerce Development, Shopify Development, Magento Development, Webflow Development, Wix Development, E-commerce Development. 40 of 57 service pages are now v3; 17 remain on v2 (list items 41-55) for later batches on the user's direction.
