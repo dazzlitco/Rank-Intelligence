@@ -267,3 +267,21 @@ The 3 extra plan pages from the reference sitemap were built one at a time on th
 - **R-305 ai-seo-packages** (head fd6c33e8; 2,734,592 bytes; 20 sections): a real distinct reference page (no redirect); 4 AI visibility tiers defined fresh (Visibility Starter/Growth, AI Authority, AI Enterprise) with a real 4-group table — the reference's compare link points to a table that does not exist. First push approval_expired (~30 min); user said "push it"; retried and landed. Parity on re-check.
 
 **Pricing/plans state: 15 of 15 pages now v3 — the whole pricing/plans family is COMPLETE** (12 pricing pages R-291–R-302 + these 3). Remaining generated-template families: Tools, case-study indexes, resources/legal. Never rebuild any of the 15 v3 pricing/plan slugs from build/generate.py.
+
+## Latest — R-314 (2026-12-01): Resources/Legal programme COMPLETE — 9 pages rebuilt to v3
+
+Built one at a time on the user's direction (2026-12-01), each from a visual inventory of the reference page (terms-of-service has no reference page — built in the family pattern), redesigned in RI's design and colours, centred headings/pills, homepage paddings/buttons. Builder: pages_resources3.py (9 PAGES). **Skipped per the user's direction mid-programme: /qna-videos/ and /growth-genius/** ("they belong to them") — both remain on the thin generated template; do not build unless re-opened.
+
+- **R-306 news** (head 082c7901; 261,980 bytes; 7 sections): the reference's article listing is EMPTY — RI follows the flow (hero, category pills, newsletter band, prose box, lead form, ask-AI) and completes it with a featured grid of 6 real RI pages. No invented articles. Parity first check.
+- **R-307 whitepaper** (head c532e675; 655,629 bytes; 4 sections): photo hero (generated library image; text rating chips, no numeric ratings) + 2 cards with generated covers. RI has no PDFs — cards link to the on-page whitepapers. Parity on re-check.
+- **R-308 whitepaper/customer-acquisition-via-seo** (head 1838c472; 463,773 bytes; 6 sections): the reference is a teaser for a PDF — RI publishes the complete original whitepaper (6 chapters) on the page, ungated. Parity on re-check.
+- **R-309 whitepaper/seo-playbook** (head d0bdd011; 494,402 bytes; 6 sections): photo hero + linked contents with all 8 chapters in full beside a sticky cover card; the reference's 8 named contributor cards replaced with a strategy-team section (no invented people). A swapped secbtn argument was caught by a bad-href scan pre-push and fixed. Parity first check.
+- **R-310 blog** (head 14f129b3; 450,476 bytes; 9 sections): the reference's 43 post cards are impossible honestly (RI has no posts/authors/dates) — the same skeleton (featured area, topic grids, A–Z index) is filled with real RI pages; the A–Z index is generated from the builders' own registries (21 letter groups). Parity first check.
+- **R-311 disclaimer** (head 682e0054; 231,676 bytes; 3 sections): the reference is one paragraph — RI's own complete 7-section disclaimer, written fresh. No lead form (reference has none). Parity first check.
+- **R-312 privacy-policy** (head c931c6e6; 268,038 bytes; 4 sections): RI's own 11-section policy written from the site's actual data practices, with proper headings (the reference uses bold text); lead form per the reference flow. Parity first check.
+- **R-313 sitemap** (head e70a3dcc; 277,856 bytes; 4 sections): full directory in 8 family groups generated from the builder registries + manifest; zero dead links. Parity on re-check.
+- **R-314 terms-of-service** (head 361b0fdc; 267,264 bytes; 4 sections): no reference page exists — RI's own 10-section terms in the legal pattern (the signed proposal is the contract; no governing-law jurisdiction invented). Parity first check.
+
+**Legal-text caveat:** the disclaimer, privacy policy and terms are competent in-house drafts, NOT lawyer-reviewed — governing-law/entity specifics are deliberately not invented and should be confirmed by the user's lawyer when convenient.
+
+**Site state:** every family is now v3 except Tools (23 pages), the case-study indexes (~90 pages), and the two skipped resource pages (qna-videos, growth-genius). Never rebuild any v3 slug from build/generate.py.
