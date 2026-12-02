@@ -316,3 +316,9 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 - R-330 keyword-generator (8972a36b), R-331 rank-checker (3c07e3c0), R-332 rank-tracker (ca6c25f3), R-333 ai-visibility-checker (3fa7cac3) live, parity-verified.
 - REMAINING (4): http-status-checker, website-links-counter, search-sense, seo-extension. Records R-330-R-333 staged for the next chunk.
 - Everything else stands as of R-329.
+
+## Latest — R-337 (2026-12-01) — TOOLS FAMILY COMPLETE: all 23 pages v3, live, parity-verified
+- R-334 http-status-checker (aed048fb), R-335 website-links-counter (12383b5c), R-336 search-sense (76490c70), R-337 seo-extension (709ab33f) live, parity-verified. Family record: R-315–R-337.
+- FUNCTIONALITY LEDGER: genuinely working in-browser — 6 calculators (CPC/CPM/CTR/CPA/conversion/ROAS), 5 schema generators (FAQ/Article/Breadcrumb/Person/Product), word counter, keyword density, domain age (live RDAP), keyword generator, HTTP status (CORS-honest), links counter (fetch or paste), search-intent classifier, SEO on-page snapshot. Honest-limit pages — rank checker (de-personalised manual check + private log), rank tracker (SERPLoft plan builder), AI visibility (readiness self-check, no fake live AI queries), SEO extension (no extension exists; the checks run on the page instead of a fake install button).
+- PROGRAMME STATE: every Rank Intelligence family is now v3 EXCEPT the case-study indexes (~90 pages, still on the generated template) and the two user-skipped pages (qna-videos, growth-genius — do not build unless re-opened).
+- Everything else stands as of R-333.
