@@ -301,3 +301,8 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 - R-320 conversion-rate (181455fb), R-321 ROAS (206d3442) live, parity-verified. All six calculators done and genuinely functional.
 - REMAINING (16): 5 schema generators (faq, article, breadcrumb, person, product), word-counter, keyword-density-checker, domain-age-checker, keyword-generator, rank-checker, rank-tracker, ai-visibility-checker, http-status-checker, website-links-counter, search-sense, seo-extension. Records R-320-R-321 staged for the next chunk.
 - Everything else stands as of R-319.
+
+## Latest — R-326 (2026-12-01) — Tools: schema generators complete (12 of 23 pages)
+- R-323 article (5cf203a7), R-324 breadcrumb (897bb533), R-325 person (010dfa5a), R-326 product (6425d28b) live, parity-verified. All five generators produce live JSON-LD with copy buttons.
+- REMAINING (11): word-counter, keyword-density-checker, domain-age-checker, keyword-generator, rank-checker, rank-tracker, ai-visibility-checker, http-status-checker, website-links-counter, search-sense, seo-extension. Records R-323-R-326 staged for the next chunk.
+- Everything else stands as of R-322.
