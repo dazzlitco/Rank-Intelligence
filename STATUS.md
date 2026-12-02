@@ -306,3 +306,8 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 - R-323 article (5cf203a7), R-324 breadcrumb (897bb533), R-325 person (010dfa5a), R-326 product (6425d28b) live, parity-verified. All five generators produce live JSON-LD with copy buttons.
 - REMAINING (11): word-counter, keyword-density-checker, domain-age-checker, keyword-generator, rank-checker, rank-tracker, ai-visibility-checker, http-status-checker, website-links-counter, search-sense, seo-extension. Records R-323-R-326 staged for the next chunk.
 - Everything else stands as of R-322.
+
+## Latest — R-329 (2026-12-01) — Tools: text tools complete (15 of 23 pages)
+- R-327 word-counter (e2af61b7), R-328 keyword-density (b853b707), R-329 domain-age (3502eedf) live, parity-verified.
+- REMAINING (8): keyword-generator, rank-checker, rank-tracker, ai-visibility-checker, http-status-checker, website-links-counter, search-sense, seo-extension. Records R-327-R-329 staged for the next chunk.
+- Everything else stands as of R-326.
