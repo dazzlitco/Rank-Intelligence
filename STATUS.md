@@ -285,3 +285,14 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 **Legal-text caveat:** the disclaimer, privacy policy and terms are competent in-house drafts, NOT lawyer-reviewed — governing-law/entity specifics are deliberately not invented and should be confirmed by the user's lawyer when convenient.
 
 **Site state:** every family is now v3 except Tools (23 pages), the case-study indexes (~90 pages), and the two skipped resource pages (qna-videos, growth-genius). Never rebuild any v3 slug from build/generate.py.
+
+## Latest — R-315 (2026-12-01) — TOOLS PROGRAMME OPEN: /tools/ v3 live
+- Tools family = 23 pages (index + 22 tools), built one at a time WITHOUT pausing between pages per the user's 2026-12-01 direction; new builder pages_tools3.py with a standing rule: every tool that can run client-side must actually run; live-data tools state their limits honestly.
+- R-315 /tools/ (6bc06289): photo hero + all-22 card grid + ask-AI; parity first check.
+- NEXT (in order): the six calculators (cpc, cpm, ctr, cpa, conversion-rate, roas), five schema generators (faq first as pattern, article, breadcrumb, person, product), text tools (word-counter, keyword-density-checker, domain-age-checker), keyword-generator, then the checkers/products (rank-checker, rank-tracker, ai-visibility-checker, http-status-checker, website-links-counter, search-sense, seo-extension). Records pushed in chunks.
+- Everything else stands as of R-314.
+
+## Latest — R-319 (2026-12-01) — Tools: index + 3 calculators live
+- R-315 /tools/ (6bc06289), R-316 CPC (48bfd592), R-317 CPM (2cec89c2), R-318 CTR (c46a67dd), R-319 CPA (b8c23091) — all v3, parity-verified, calculators genuinely compute (live + button, with reverse maths).
+- REMAINING in family: conversion-rate + roas calculators; 5 schema generators; word-counter, keyword-density, domain-age; keyword-generator; rank-checker, rank-tracker, ai-visibility-checker, http-status-checker, website-links-counter, search-sense, seo-extension (17 pages). Records R-315-R-319 staged, pushed in the next chunk.
+- Everything else stands as of R-314.
