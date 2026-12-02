@@ -1934,3 +1934,32 @@ Maintained by: Muse, for the user
 
 ### R-354 — 2026-12-02 — Case-study QA fix: related-card padding (9b75d0c3, 8b980fbc, e3373b9b)
 - Browser QA of /case-study/booking-com/ passed everything (hero, article flow, sidebar stats, browse pills, stats band, Ask AI, lead form — no raw code, no broken images) EXCEPT one defect: the sidebar related-card descriptions touched the card's left border — the card body was an inline <span>, so its padding did not apply around the block description inside. Fix at source: .csrelcard .b is now display:block in CS_CSS; all 10 pages rebuilt and re-pushed in 3 batches; live parity re-verified 10/10. Next register number: R-355.
+
+### R-355 — 2026-12-02 — Case-study batch 2 opens: /case-study/biodigital/ (ab42d7bb)
+- USER DIRECTIVE (2026-12-02): build the NEXT 10 case studies the same way. COUNT NOTE: RI's documented client list holds 18 cases in total; 10 were built in R-344–R-353, so exactly 8 remain — this batch is those 8 (BioDigital, MyVitaminStore.pk, 123Reg.co.uk, Current Bank, IDEO, SetApp, The Vitamin Shoppe, Floyd). No clients invented to reach 10. Same method: reference detail flow, RI cases only, exact recorded metrics, fresh hero photo per case, client-name slugs under /case-study/.
+- /case-study/biodigital/ (Healthcare Technology): SEM & Google Ads; +4,000% customer interest and +300% leads (both recorded). NO logo on record — hero card uses a text wordmark (standing gap, as with Instacart). All checks clean (favicon.svg false positive aside); parity MATCH.
+
+### R-356 — 2026-12-02 — /case-study/myvitaminstore/ (3df5c751)
+- MyVitaminStore.pk (Healthcare & Wellness Retail): Facebook Ads; +500% organic revenue (recorded — note the channel is Facebook Ads per RI's record). No logo on record — wordmark. All checks clean; parity MATCH.
+
+### R-357 — 2026-12-02 — /case-study/123reg/ (b7bd6622)
+- 123Reg.co.uk (Internet & Domains): social media marketing & SEM; +430% revenue growth in the domain-selling business (recorded). Logo on record. All checks clean; parity MATCH.
+
+### R-358 — 2026-12-02 — /case-study/current-bank/ (e2268d27)
+- Current Bank (Banking & Fintech): semantic SEO; +800% mobile app installs (recorded). Logo on record. All checks clean; parity MATCH.
+
+### R-359 — 2026-12-02 — /case-study/ideo/ (dcc90b8d)
+- IDEO (Media Production & Design): UX & website design. No percentage on record — qualitative phrase metrics only (better user experience; SEO-optimised website). Logo on record. All checks clean; parity MATCH.
+
+### R-360 — 2026-12-02 — /case-study/setapp/ (3b0d8b3b)
+- SetApp (Software & Apps): web development. No percentage on record — qualitative phrase metric (website visibility uplifted). Logo on record. All checks clean; parity MATCH.
+
+### R-361 — 2026-12-02 — /case-study/vitamin-shoppe/ (4357f0dc)
+- The Vitamin Shoppe (Healthcare & Wellness Retail): 5-step SEO & link building. No percentage on record — the recorded outcome is top ("ultimate") SERP rankings, stated as a phrase metric. Logo on record. All checks clean; parity MATCH.
+
+### R-362 — 2026-12-02 — /case-study/floyd/ (a94fff8e)
+- Floyd (Household & Furniture): off-page optimisation; +400% organic revenue and 10x growth recorded across the program (the record's "10x" carries no label of its own, so it is presented unadorned — no metric invented for it). Logo on record. All checks clean; parity MATCH — batch 2's 8 pages all live.
+
+### R-363 — 2026-12-02 — Sitemap integration for batch 2 (089650b0); all 18 RI cases now have detail pages
+- The sitemap PAGE's Case Studies & Clients group now lists all 18 detail pages with proper client-name labels (label map extended in build_sitemap3); sitemap.xml extended the same way — 261 <loc> total. First push attempt was interrupted by a service restart; live state was checked (still 253), the push repeated once, and both files verified live (261 locs; sitemap page parity MATCH).
+- FAMILY STATE: pages_casestudies3.py now holds ALL 18 of RI's documented cases as detail pages — the case-study detail family is COMPLETE against the current client list. Site state: 200 of 261 pages built. Still on the generated template: the 59 case-study INDEX pages only (hub, topic/industry/named-client indexes, *-clients), plus the 2 skipped pages. If RI signs new clients, their cases join core_data first, then get pages by the same builder. Next register number: R-364.
