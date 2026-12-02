@@ -337,3 +337,9 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 - Pushes: samples 7deb73d3/09f5d5ad, sitemap eyebrow fix d3bc7dd5, g01–g87 (final head ff65cba9), stragglers cee871ac/29073ee3. Full 179-page live parity sweep clean.
 - PROGRAMME STATE: every built page now renders correctly with the decorated chrome. Remaining on the generated template: 59 case-study indexes (PARKED), get-demo / seo-company / seo-agency (user directed build next, R-341 onward), qna-videos + growth-genius (SKIPPED). Next register number: R-341.
 - Everything else stands as of R-339.
+
+## Latest — R-341–R-343 (2026-12-02) — STANDALONE TRIO BUILT: /get-demo/, /seo-company/, /seo-agency/ all live, byte-parity exact
+- /get-demo/ (c4693a24, QA fix f4099ee7): landing page to the reference's get-demo flow — navy hero, 3-step timeline, RI's real lead form imported into a sticky white card, trust cards with RI's own figures (100+ brands, 50+ awards, 21 testimonials, 18 case studies; no invented ratings), fresh team photo. Browser QA caught two class-scoping defects (form fields unstyled without the .leadright class; star icons unsized without RES_CSS) — both fixed at source.
+- /seo-company/ (732ed700) and /seo-agency/ (ac740be4): the reference redirects BOTH slugs to its flagship SEO page; per precedent RI keeps distinct pages — the flagship's 19-section flow with a company angle and an agency angle respectively, fresh hero photos, RI plan cards + comparison table. /seo-company/ passed full browser QA. Sitemap Company group now lists both pages.
+- New builder: build/core/pages_standalone3.py (3 PAGES). SITE STATE: 182 of 243 pages built. Remaining on the generated template: ONLY the 59 case-study indexes (PARKED) + qna-videos/growth-genius (SKIPPED). Next register number: R-344.
+- Everything else stands as of R-340.
