@@ -296,3 +296,8 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 - R-315 /tools/ (6bc06289), R-316 CPC (48bfd592), R-317 CPM (2cec89c2), R-318 CTR (c46a67dd), R-319 CPA (b8c23091) — all v3, parity-verified, calculators genuinely compute (live + button, with reverse maths).
 - REMAINING in family: conversion-rate + roas calculators; 5 schema generators; word-counter, keyword-density, domain-age; keyword-generator; rank-checker, rank-tracker, ai-visibility-checker, http-status-checker, website-links-counter, search-sense, seo-extension (17 pages). Records R-315-R-319 staged, pushed in the next chunk.
 - Everything else stands as of R-314.
+
+## Latest — R-321 (2026-12-01) — Tools: calculators complete (7 of 23 pages)
+- R-320 conversion-rate (181455fb), R-321 ROAS (206d3442) live, parity-verified. All six calculators done and genuinely functional.
+- REMAINING (16): 5 schema generators (faq, article, breadcrumb, person, product), word-counter, keyword-density-checker, domain-age-checker, keyword-generator, rank-checker, rank-tracker, ai-visibility-checker, http-status-checker, website-links-counter, search-sense, seo-extension. Records R-320-R-321 staged for the next chunk.
+- Everything else stands as of R-319.
