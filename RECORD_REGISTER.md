@@ -1895,3 +1895,42 @@ Maintained by: Muse, for the user
 - Same reference finding as R-342: /seo-agency/ redirects to the same flagship page. RI's page uses the identical 19-section flow with an AGENCY angle — partnership copy throughout (dedicated strategist, no lock-in contracts, named team, honest reporting), distinct H1/benefits/challenges/why-us/process/growth/FAQs from /seo-company/; fresh generated strategy-session hero photo (seo-agency-hero.webp, q68). Verified: 19 sections, all checks clean, parity MATCH.
 - SITEMAP FIX (same commit): build_sitemap3's Company group now also lists /seo-company/ and /seo-agency/ (they were missing from the directory); sitemap rebuilt and parity-verified.
 - FAMILY STATE: the standalone trio is complete — 182 of 243 pages now built. The ONLY pages left on the generated template are the 59 case-study indexes (PARKED at the user's direction) and the 2 skipped pages (qna-videos, growth-genius). PAGE_STATUS.md updated to match. Next register number: R-344.
+
+### R-344 — 2026-12-02 — Case-study detail pages programme opens: /case-study/booking-com/ (a4582b50)
+- USER DIRECTIVE (2026-12-02): build Case Study pages — take 10, modify them according to RI's client list (names already on the site), change slugs to the client names, do NOT copy the reference's cases; clone ONE reference page's flow, redesign in RI design/colors, fresh images, centered pills/headings, homepage standards, one page at a time, push + records.
+- METHOD: the flow was inventoried visually from ONE reference detail page (a website-development case study): photo hero + breadcrumb + highlighted-metric headline + client logo card; two-column body (article: The Client → The Objective → The Challenge → testimonial slot → The Solution numbered workstreams → The Result with big metric + benefit cards → The Conclusion; sidebar: 4-stat card + related cases); browse-pills row; lead form; Ask AI; stats. RI substitutions, all disclosed: the testimonial slot carries the case's documented headline metric as a pull-stat (RI holds NO per-client quotes on record — none invented); the sidebar stats are RI's (21 testimonials / 100+ brands / 50+ awards / 18 case studies); every case is one of RI's OWN 18 documented cases (core_data.json) with EXACTLY its recorded metrics — narratives are qualitative and invent no figures, dates, quotes or people. Slugs are NEW nested URLs /case-study/<client>/ (site total grows 243 → 253).
+- NEW BUILDER: build/core/pages_casestudies3.py — CS_CSS (<style>-wrapped), shared _case_page composition, per-case data dicts; fresh generated hero photo per case (q68, 64–175 KB).
+- THE 10 (user asked for 10): Booking.com, BYJU'S, Fabletics, Casper, Instacart, Qatar Airways, Monzo Bank, Adobe, OpenCare, Adzuna — a spread across travel, education, fashion, household, grocery, banking, media, healthcare and employment.
+- /case-study/booking-com/: SEO Strategy; +520% organic traffic (RI's recorded figure and the site's own floatchip case). Client logo from client_logos. Verified: balanced, 1 H1, 0 dead links (favicon.svg false positive aside), stray-CSS NONE, title 42 / desc 137; live parity MATCH.
+
+### R-345 — 2026-12-02 — /case-study/byjus/ (4168e067)
+- BYJU'S (Education): link building & content marketing; +1200% traffic growth (recorded). Logo on record. All checks clean; parity MATCH.
+
+### R-346 — 2026-12-02 — /case-study/fabletics/ (519a30c6)
+- Fabletics (Fashion): link building strategy; +215% organic traffic growth (recorded). Logo on record. All checks clean; parity MATCH.
+
+### R-347 — 2026-12-02 — /case-study/casper/ (6fb23007)
+- Casper (Household & Sleep): PPC; +350% leads and +4,000% non-branded clicks (both recorded). Logo on record. All checks clean; parity MATCH.
+
+### R-348 — 2026-12-02 — /case-study/instacart/ (ec777022)
+- Instacart (Shopping): local SEO & GMB optimisation; +2,200% revenue (recorded). NO logo on record (standing gap) — hero card uses a text wordmark, consistent with prior pages. All checks clean; parity MATCH.
+
+### R-349 — 2026-12-02 — /case-study/qatar-airways/ (4bc2406e)
+- Qatar Airways (Travel): Google Ads; +1,600% engagement and +700% reservations (both recorded). Logo on record. All checks clean; parity MATCH.
+
+### R-350 — 2026-12-02 — /case-study/monzo-bank/ (cab3187e)
+- Monzo Bank (Banking & Fintech): ASO & content marketing. The recorded case carries NO percentage — the Result section leads with the recorded qualitative outcome (boosted app reach & visibility) as phrase metrics; nothing numeric invented. Logo on record. All checks clean; parity MATCH.
+
+### R-351 — 2026-12-02 — /case-study/adobe/ (928e4913)
+- Adobe (Digital Media): website design & page-speed optimisation for Adobe.com. No percentage on record — qualitative phrase metrics only. Logo on record. All checks clean; parity MATCH.
+
+### R-352 — 2026-12-02 — /case-study/opencare/ (8d2a18ff)
+- OpenCare (Healthcare): PPC; +350% lead generation and +240% conversion rate (both recorded). Logo on record. All checks clean; parity MATCH.
+
+### R-353 — 2026-12-02 — /case-study/adzuna/ (e6addf15) + sitemap integration (4b9caa51); 10-case programme complete
+- Adzuna (Employment): ASO & PPC; +950% app installs (recorded). Logo on record. All checks clean; parity MATCH — all 10 case pages live and byte-parity exact.
+- SITEMAP INTEGRATION (same day): the sitemap PAGE's Case Studies & Clients group now leads with the 10 detail pages (proper client-name labels via an override map in build_sitemap3); sitemap.xml regenerated with the 10 URLs inserted after the hub — 253 <loc> total. Both pushed and verified (the link checker's "dead" flags for the 10 are the known manifest false positive — the pages are live).
+- FAMILY STATE: 192 of 253 pages now built (182 prior + 10 new). Still on the generated template: the 59 case-study INDEX pages (hub, topic/industry/named-client indexes, *-clients) — the detail pages link to them via the browse-pills row; building the indexes remains a separate programme whenever the user directs it. Remaining of RI's 18 cases without detail pages: BioDigital, MyVitaminStore.pk, 123Reg.co.uk, Current Bank, IDEO, SetApp, The Vitamin Shoppe, Floyd — available for a second batch of 8 on the user's word. Next register number: R-355.
+
+### R-354 — 2026-12-02 — Case-study QA fix: related-card padding (9b75d0c3, 8b980fbc, e3373b9b)
+- Browser QA of /case-study/booking-com/ passed everything (hero, article flow, sidebar stats, browse pills, stats band, Ask AI, lead form — no raw code, no broken images) EXCEPT one defect: the sidebar related-card descriptions touched the card's left border — the card body was an inline <span>, so its padding did not apply around the block description inside. Fix at source: .csrelcard .b is now display:block in CS_CSS; all 10 pages rebuilt and re-pushed in 3 batches; live parity re-verified 10/10. Next register number: R-355.
