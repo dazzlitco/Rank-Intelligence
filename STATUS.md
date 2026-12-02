@@ -329,3 +329,11 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 - Page weights: heaviest page 4,284 KB → 2,744 KB; typical v3 page ~2.4–2.9 MB (self-contained architecture — shared stacks embedded per page).
 - PROGRAMME STATE: every built family (homepage, core 11 + services hub, services 57, industries 27, locations 35, pricing 15, resources/legal 9, tools 23) now carries the decorated chrome and trimmed meta. Remaining on the generated template, by user direction: 59 case-study indexes (PARKED), get-demo, seo-company, seo-agency; qna-videos + growth-genius SKIPPED. Next register number: R-340.
 - Everything else stands as of R-337.
+
+## Latest — R-340 (2026-12-02) — RENDERING FIXES + MEGAMENU UPGRADE + SITEMAP REBUILD: all 179 built pages live, byte-parity exact
+- Two CSS placement bugs fixed: (1) R-339's decoration CSS sat after </style> in tpl-style.html and printed as visible code above the header on all 178 template-built pages — moved inside the style element. (2) IND3_CSS / RES_CSS / TOOL_CSS were never wrapped in <style>, so Industries (27), Resources (9) and Tools (23) pages dumped their page CSS as text and rendered unstyled since their v3 builds — all three constants wrapped at definition. New standing checks: stray-CSS detector on every page + rendered-browser QA on samples before any mass push.
+- Megamenu: topic icons on all 99 dropdown links; animated SVG motifs on all 7 featured cards (growth chart, twinkling stars, rotating gear + orbit, shield check, expert calendar, trophy sparkles, growing bars) — CSS-only, reduced-motion respected, browser-QA confirmed.
+- Sitemap rebuilt to the reference's rendered flow: navy hero + original hanging-sign tree illustration, 3-column link directory (Services wide, 2 sub-columns), Ask AI + stats closing.
+- Pushes: samples 7deb73d3/09f5d5ad, sitemap eyebrow fix d3bc7dd5, g01–g87 (final head ff65cba9), stragglers cee871ac/29073ee3. Full 179-page live parity sweep clean.
+- PROGRAMME STATE: every built page now renders correctly with the decorated chrome. Remaining on the generated template: 59 case-study indexes (PARKED), get-demo / seo-company / seo-agency (user directed build next, R-341 onward), qna-videos + growth-genius (SKIPPED). Next register number: R-341.
+- Everything else stands as of R-339.
