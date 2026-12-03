@@ -364,3 +364,8 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 - At the user's direction, the 17 *-marketing-case-studies pages (reference-site client names, not RI clients) are GONE: files deleted from the repo, removed from sitemap.xml (244 URLs), the sitemap page, the page manifest and the generator's slug list. A branded root 404.html was added because Pages served the homepage (HTTP 200) for missing URLs — all 17 now return a real 404, verified live; homepage/hub unaffected.
 - SITE STATE: 201 of 244 built. Remaining on the template: 41 case-study indexes (17 topic/service, 11 industry, 13 *-clients) + 2 skipped. Next register number: R-366.
 - Everything else stands as of R-364.
+
+## Latest — R-366 (2026-12-02) — Q&A Videos + Growth Genius removed completely; site total now 242 URLs
+- At the user's direction, /qna-videos/ and /growth-genius/ are GONE: page files deleted, mega-menu links stripped from the shared header on all 200 built pages (124-batch push, interrupted once by a service restart and completed after a live byte-comparison identified the missing batches), News-page pills removed, sitemap.xml (242 URLs) and the sitemap page cleaned, manifest + generator lists updated. Both URLs verified live as 404 with zero references on key pages.
+- SITE STATE: 201 of 242 built. Remaining on the template: 41 case-study index pages only. Next register number: R-367.
+- Everything else stands as of R-365.
