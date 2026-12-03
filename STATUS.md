@@ -359,3 +359,8 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 - The Case Studies hub is now a full v3 page (build_hub() in pages_casestudies3.py): pastel hero with RI stats card, Filter By sidebar (Goals/Solutions/Brands/Industries accordions linking to RI's real index + detail pages), featured Booking.com card + all 18 documented case cards, stats band, Ask AI, lead form. Reference video cards and mini-form band substituted honestly (no RI videos exist; standard lead form kept). Live byte-parity verified.
 - Remaining on the generated template: 58 case-study INDEX pages (topic/service, industry, named-client, *-clients) + 2 skipped (qna-videos, growth-genius). Next register number: R-365.
 - Everything else stands as of R-363.
+
+## Latest — R-365 (2026-12-02) — 17 named-client index pages removed completely; site total now 244 URLs
+- At the user's direction, the 17 *-marketing-case-studies pages (reference-site client names, not RI clients) are GONE: files deleted from the repo, removed from sitemap.xml (244 URLs), the sitemap page, the page manifest and the generator's slug list. A branded root 404.html was added because Pages served the homepage (HTTP 200) for missing URLs — all 17 now return a real 404, verified live; homepage/hub unaffected.
+- SITE STATE: 201 of 244 built. Remaining on the template: 41 case-study indexes (17 topic/service, 11 industry, 13 *-clients) + 2 skipped. Next register number: R-366.
+- Everything else stands as of R-364.
