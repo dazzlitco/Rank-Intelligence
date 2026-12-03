@@ -389,3 +389,7 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 - User-directed audit of all 242 pages + tools: header/footer verified on every page; zero dead links, zero stray CSS, zero brand traces, canonicals correct, 1 H1 per page, all inline JS syntax-clean. Live sweep 242/242 (HTTP 200 + byte parity). Browser QA (Dallas location page) and functional tool tests (ROAS calculator, word counter — exact expected results) passed. Two fixes: R-414 duplicate title/H1 on the USA locations hub, R-415 meta description on the 404 page.
 - Site remains complete at 242/242. Next register number: R-417.
 - Everything else stands as of R-413.
+
+## Latest — R-418/R-419 (2026-12-03) — Solutions + Industries icons on all internal pages
+- User-directed: the shared Solutions cards (12) and Industries tiles (16) now carry topic-mapped icons (lavender chip, navy line icon, green on hover) on all 165 internal pages that have these sections — services, industries, locations, pricing (incl. the More Plans grids), standalone and all case-study hub/index/clients pages. Homepage untouched, as directed. Browser QA passed on the Local SEO sample; live parity 165/165. Next register number: R-420.
+- Everything else stands as of R-416/R-417 (full audit passed, 242/242).
