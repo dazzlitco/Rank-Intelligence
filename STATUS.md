@@ -379,3 +379,8 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 - All 11 industry indexes are now v3 pages (_ixi entries in pages_casestudies3.py INDEXES; the reference's industry index URL is a 404, so RI built its own in the confirmed category flow, opening the Industries filter group). 20 case→industry assignments mapped from documented industries; Automobile and Real Estate have no documented RI case and carry the honest empty panel + explore grid. Parity 11/11; visual QA passed; R-398 polish (all metric figures green on cards, tighter listing spacing) applied to the hub + all 28 indexes, parity 29/29.
 - Remaining on the generated template: 13 pages — the *-clients category pages, the final family. Next register number: R-399.
 - Everything else stands as of R-385.
+
+## Latest — R-399–R-413 (2026-12-03) — 13 CLIENTS category pages rebuilt — SITE COMPLETE: 242 of 242 built
+- All 13 *-clients pages are now v3 pages (CLIENT_PAGES + build_clients() in pages_casestudies3.py), following the reference's rendered clients flow: services-style hero with honesty checks, centred category pill row, wide horizontal case cards with results figures, homepage CTA band, "More Clients" logo chips for clients without a case on the page, centred prose, one real testimonial quote card, solutions, stats, Ask AI, lead form. Automobile and Fantasy Sports carry the honest empty panel + all-18 wide cards. Parity 13/13; visual QA passed after the R-413 hero-button fix.
+- **No page remains on the old generated template — the Rank Intelligence site rebuild is complete (242/242).** Next register number: R-414.
+- Everything else stands as of R-398.

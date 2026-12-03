@@ -2087,3 +2087,51 @@ Maintained by: Muse, for the user
 ### R-398 — 2026-12-02 — Polish: all metric figures green + padding trim (hub + 28 indexes)
 - _hl_line now wraps EVERY recorded metric figure that appears verbatim in a card headline in the green .csm span (token-safe two-pass replacement). Listing sections' bottom padding cut to 24px and the category-prose section's top padding to 36px. Hub + all 28 index pages (17 topic + 11 industry) rebuilt and re-pushed; live parity re-verified 29/29 (first push run was interrupted by a service restart at 11/29 — the 18 remaining files were identified by byte check and re-pushed).
 - SITE STATE: 229 of 242 pages built. Remaining on the generated template: 13 pages — the *-clients category pages (the final family). Next register number: R-399.
+
+### R-399 — 2026-12-03 — CLIENTS category programme opens: /healthcare-clients/ (cb7c7104)
+- USER DIRECTIVE (2026-12-03): build the 13 *-clients category pages, one at a time, same standing method. Reference page inventoried VISUALLY first (infidigit.com/healthcare-clients/ EXISTS, unlike its industry indexes): light left-aligned hero (breadcrumb, pill, H1, intro, 3 checkmark bullets, CTA, review strip) → horizontal industry-pill filter row → a vertical stack of HORIZONTAL case cards (photo left, text right, small client logo top-right, headline, paragraph, read-more, results figures) — no standalone logo grid → gradient CTA banner → single testimonial quote card → solutions grid → lead form → Ask AI row → metrics band.
+- RI BUILD (build_clients() + CLIENT_PAGES in pages_casestudies3.py; run `python3 pages_casestudies3.py <clients-slug>`): services-style hero (breadcrumb Home › Case Studies › category, "Our Clients" pill, 3 honesty checks, partner logos, faces, photo + peak-growth chip, STATBAND) → centred category pill row (13 pages, current green) → wide horizontal case cards for the category's documented cases (photo, logo, service tag, headline with green metrics, sub, results figures, read-the-case-study link) → homepage CTA band → "More <Category> Clients" logo-chip strip for category clients without a case on that page (from CLIENT_INFO) → centred prose → ONE real testimonial quote card (deterministic pick from TESTIS) → solutions3 → stats → Ask AI → lead form. Categories with no documented clients (automobile, fantasy-sports) carry the honest empty panel + all 18 cases as wide cards.
+- /healthcare-clients/ (cb7c7104): 4 wide cards (OpenCare, BioDigital, MyVitaminStore.pk, Vitamin Shoppe). All checks clean; parity in the R-412 sweep.
+
+### R-400 — 2026-12-03 — /travel-clients/ (5dac3332)
+- 2 wide cards: Booking.com, Qatar Airways. All checks clean.
+
+### R-401 — 2026-12-03 — /bfsi-clients/ (34b50790)
+- 2 wide cards (Monzo, Current Bank) + 1 chip (BlockFi). All checks clean.
+
+### R-402 — 2026-12-03 — /e-commerce-clients/ (1063676b)
+- 4 wide cards (Casper, Instacart, Floyd, MyVitaminStore.pk) + 2 chips (Fabletics, Vitamin Shoppe — their cases sit under other categories). All checks clean.
+
+### R-403 — 2026-12-03 — /b2b-clients/ (489b2e35)
+- 2 wide cards (Adzuna, 123Reg) + 8 chips (Adobe, IDEO, Criteo, Dialpad, Salesloft, Phonexa, goTenna, Brew Interactive). All checks clean.
+
+### R-404 — 2026-12-03 — /fashion-clients/ (f0400b6c)
+- 1 wide card: Fabletics. All checks clean.
+
+### R-405 — 2026-12-03 — /beauty-fitness-clients/ (76bdcf48)
+- 2 wide cards: Fabletics, The Vitamin Shoppe. All checks clean.
+
+### R-406 — 2026-12-03 — /edtech-clients/ (92dcb121)
+- 1 wide card: BYJU'S. All checks clean.
+
+### R-407 — 2026-12-03 — /aso-clients/ (b776177c)
+- 2 wide cards: Monzo, Adzuna (the two documented ASO engagements). All checks clean.
+
+### R-408 — 2026-12-03 — /cro-clients/ (066944c1)
+- 3 wide cards: OpenCare, IDEO, Adobe. All checks clean.
+
+### R-409 — 2026-12-03 — /arts-entertainment-clients/ (c0bb2460)
+- 2 wide cards: Adobe, IDEO. All checks clean.
+
+### R-410 — 2026-12-03 — /automobile-clients/ (98052bf1)
+- EMPTY category: honest panel + all 18 cases as wide cards. All checks clean.
+
+### R-411 — 2026-12-03 — /fantasy-sports-clients/ (0567b4fd)
+- EMPTY category: honest panel + all 18 cases as wide cards. All checks clean.
+
+### R-412 — 2026-12-03 — Clients programme close: parity 13/13 + visual QA (button fix → R-413)
+- Full live byte-parity sweep: 13/13 MATCH. Browser visual QA of /b2b-clients/: layout fully confirmed (hero with checks, pill row with B2B active, 2 wide cards, CTA band, 8 logo chips, prose, quote card, solutions, stats, Ask AI, lead form; no code, no overlaps, no broken images). One defect: the hero's "See Case Studies" button rendered solid green — the .btn-o class has no rule in this CSS stack.
+
+### R-413 — 2026-12-03 — Clients hero button fix
+- CL_CSS now carries explicit .svchero .btn-g (green) and .svchero a.btn-o (white, ink border) rules. All 13 clients pages rebuilt and re-pushed (5 batches); live parity re-verified 13/13.
+- **SITE STATE: 242 of 242 pages built. No page remains on the old generated template.** The full Rank Intelligence rebuild (homepage + services 57 + industries 27 + locations 35 + pricing 15 + resources/legal 9 + tools 23 + core 11 + standalone 3 + case hub + 18 case details + 28 indexes + 13 clients pages) is complete. Next register number: R-414.
