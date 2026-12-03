@@ -2045,3 +2045,45 @@ Maintained by: Muse, for the user
 ### R-385 — 2026-12-02 — QA fixes: accordion height + hero photo de-duplication
 - HUB_CSS: .csacc-b max-height 300px → 480px so the 9-item Solutions list displays in full (the 18-item Brands list still scrolls, as intended). _idx_hero: hero photo now uses the category's SECOND case photo (or the hub photo for single-case and empty categories) so it never duplicates the first card.
 - Hub + all 17 indexes rebuilt and re-pushed (7 batches); live parity re-verified 18/18. Next register number: R-386.
+
+### R-386 — 2026-12-02 — Industry case-study INDEX programme opens: /e-commerce-case-studies/ (a3aa11d7)
+- USER DIRECTIVE (2026-12-02): build the 11 industry case-study indexes, one page at a time, same standing clone/redesign method. REFERENCE CHECK: the reference's industry index URL (/healthcare-case-studies/) returns its 404 page — the reference has no live equivalent at that URL, so per precedent (R-190/R-288) RI builds its own pages in the CONFIRMED category-index flow (inventoried from /seo-case-studies/, R-367). Industry pages open the INDUSTRIES filter group instead of Goals/Solutions (build_index now honours a per-index 'open' key; _ixi() entries).
+- Case→industry mapping (from each case's documented industry; 20 assignments): e-commerce 4 (Casper D2C, Instacart platform, Floyd D2C, MyVitaminStore.pk store); healthcare 4; B2B 2 (Adzuna, 123Reg); travel 2; beauty & fitness 2 (Fabletics, Vitamin Shoppe sports nutrition); BFSI 2; arts & entertainment 2 (Adobe, IDEO); fashion 1 (Fabletics); edtech 1 (BYJU'S). Automobile and Real Estate have NO documented RI case → honest empty panel + all-18 explore grid. SetApp (software, no matching industry index) appears in no industry index — not forced.
+- /e-commerce-case-studies/ (a3aa11d7): 4 cards. All checks clean; parity in the R-397 sweep.
+
+### R-387 — 2026-12-02 — /automobile-case-studies/ (df70d8ea)
+- EMPTY category (no documented RI automotive case): honest empty panel + all-18 explore grid. All checks clean.
+
+### R-388 — 2026-12-02 — /b2b-seo-case-studies/ (b890ca27)
+- 2 cards: Adzuna, 123Reg. All checks clean.
+
+### R-389 — 2026-12-02 — /travel-case-studies/ (2bcf85fb)
+- 2 cards: Booking.com, Qatar Airways. All checks clean. (Distinct page from the topic index /travel-industry-seo-case-studies/.)
+
+### R-390 — 2026-12-02 — /beauty-fitness-case-studies/ (562483d0)
+- 2 cards: Fabletics, The Vitamin Shoppe. All checks clean.
+
+### R-391 — 2026-12-02 — /fashion-seo-case-studies/ (517b7a2a)
+- 1 card: Fabletics. All checks clean.
+
+### R-392 — 2026-12-02 — /bfsi-case-studies/ (8dd256e6)
+- 2 cards: Monzo Bank, Current Bank. All checks clean.
+
+### R-393 — 2026-12-02 — /healthcare-seo-case-studies/ (0cb9c699)
+- 4 cards: OpenCare, BioDigital, MyVitaminStore.pk, The Vitamin Shoppe. All checks clean.
+
+### R-394 — 2026-12-02 — /edtech-case-studies/ (9872220d)
+- 1 card: BYJU'S. All checks clean.
+
+### R-395 — 2026-12-02 — /real-estate-case-studies/ (c82a302c)
+- EMPTY category (no documented RI property case): honest empty panel + all-18 explore grid. All checks clean.
+
+### R-396 — 2026-12-02 — /arts-entertainment-case-studies/ (7d597995)
+- 2 cards: Adobe, IDEO. All checks clean.
+
+### R-397 — 2026-12-02 — Industry index programme close: parity 11/11 + visual QA (polish → R-398)
+- Full live byte-parity sweep: 11/11 MATCH. Browser visual QA of /healthcare-seo-case-studies/: layout fully confirmed (Industries filter group open with Healthcare marked, 4 cards, centred sections, toolkit, solutions, stats, Ask AI, lead form; no code, no overlaps, no broken images). Two polish items flagged: card headlines highlighted only the FIRST recorded metric figure green; a wide gap between the card grid and the category prose.
+
+### R-398 — 2026-12-02 — Polish: all metric figures green + padding trim (hub + 28 indexes)
+- _hl_line now wraps EVERY recorded metric figure that appears verbatim in a card headline in the green .csm span (token-safe two-pass replacement). Listing sections' bottom padding cut to 24px and the category-prose section's top padding to 36px. Hub + all 28 index pages (17 topic + 11 industry) rebuilt and re-pushed; live parity re-verified 29/29 (first push run was interrupted by a service restart at 11/29 — the 18 remaining files were identified by byte check and re-pushed).
+- SITE STATE: 229 of 242 pages built. Remaining on the generated template: 13 pages — the *-clients category pages (the final family). Next register number: R-399.

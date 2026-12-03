@@ -374,3 +374,8 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 - All 17 topic/service indexes are now v3 pages (INDEXES + build_index() in pages_casestudies3.py): hub-style hero, Filter By sidebar (Goals + Solutions pre-expanded, current category marked), the category's documented RI cases as cards (36 assignments mapped from recorded service/metric/industry), centred category prose + toolkit, solutions grid, stats, Ask AI, lead form. Four categories with no documented RI case (Amazon SEO, LLM, Gaming, Fantasy Sports) carry an honest empty panel + the full 18-case explore grid. Parity 17/17; visual QA passed after R-385 fixes (accordion list height; hero photos de-duplicated from the first card).
 - Remaining on the generated template: 24 pages — 11 industry indexes + 13 *-clients pages. Next register number: R-386.
 - Everything else stands as of R-366.
+
+## Latest — R-386–R-398 (2026-12-02) — 11 industry case-study INDEX pages rebuilt; 229 of 242 built
+- All 11 industry indexes are now v3 pages (_ixi entries in pages_casestudies3.py INDEXES; the reference's industry index URL is a 404, so RI built its own in the confirmed category flow, opening the Industries filter group). 20 case→industry assignments mapped from documented industries; Automobile and Real Estate have no documented RI case and carry the honest empty panel + explore grid. Parity 11/11; visual QA passed; R-398 polish (all metric figures green on cards, tighter listing spacing) applied to the hub + all 28 indexes, parity 29/29.
+- Remaining on the generated template: 13 pages — the *-clients category pages, the final family. Next register number: R-399.
+- Everything else stands as of R-385.
