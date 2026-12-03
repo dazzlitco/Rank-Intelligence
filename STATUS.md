@@ -369,3 +369,8 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 - At the user's direction, /qna-videos/ and /growth-genius/ are GONE: page files deleted, mega-menu links stripped from the shared header on all 200 built pages (124-batch push, interrupted once by a service restart and completed after a live byte-comparison identified the missing batches), News-page pills removed, sitemap.xml (242 URLs) and the sitemap page cleaned, manifest + generator lists updated. Both URLs verified live as 404 with zero references on key pages.
 - SITE STATE: 201 of 242 built. Remaining on the template: 41 case-study index pages only. Next register number: R-367.
 - Everything else stands as of R-365.
+
+## Latest — R-367–R-385 (2026-12-02) — 17 topic/service case-study INDEX pages rebuilt; 218 of 242 built
+- All 17 topic/service indexes are now v3 pages (INDEXES + build_index() in pages_casestudies3.py): hub-style hero, Filter By sidebar (Goals + Solutions pre-expanded, current category marked), the category's documented RI cases as cards (36 assignments mapped from recorded service/metric/industry), centred category prose + toolkit, solutions grid, stats, Ask AI, lead form. Four categories with no documented RI case (Amazon SEO, LLM, Gaming, Fantasy Sports) carry an honest empty panel + the full 18-case explore grid. Parity 17/17; visual QA passed after R-385 fixes (accordion list height; hero photos de-duplicated from the first card).
+- Remaining on the generated template: 24 pages — 11 industry indexes + 13 *-clients pages. Next register number: R-386.
+- Everything else stands as of R-366.

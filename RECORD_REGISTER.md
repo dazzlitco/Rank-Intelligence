@@ -1984,3 +1984,64 @@ Maintained by: Muse, for the user
 - PUSH: 124 size-capped batches. The first run was interrupted by a service restart after ~64 batches; live byte-comparison identified the 60 un-pushed batches, which were re-pushed (one batch, r366-99, was skipped by a shell read quirk and pushed separately — d04abe00).
 - VERIFIED LIVE: /qna-videos/ and /growth-genius/ return 404; sitemap.xml has 242 <loc>; homepage, /services/, /news/, /sitemap/ and /case-study/ all serve ZERO references to either slug; full 203-file live byte-parity sweep clean. The only remaining mentions of the two names are inside the project's own historical records (Register/STATUS/SITEMAP_INFIDIGIT docs) — not on any page, menu or sitemap.
 - SITE STATE: 201 of 242 pages built; 41 case-study index pages remain on the generated template; nothing is in the skipped category any more. Next register number: R-367.
+
+### R-367 — 2026-12-02 — Topic/service case-study INDEX programme opens: /seo-case-studies/ (ddc1d7ab)
+- USER DIRECTIVE (2026-12-02): build the 17 topic/service case-study indexes, one page at a time, following the standing clone/redesign method. Reference category page inventoried VISUALLY first (infidigit.com/seo-case-studies/): pastel two-column hero (NO breadcrumb on category pages; faces row, award logos, white 2×2 stats card, photo right with floating badges + AI pill) → sticky Filter By sidebar (Goals + Solutions PRE-EXPANDED, Brands/Industries collapsed) + 3-column card grid → category content (centred H2 with orange underline, two further H2 sections, 6-item toolkit list) → "Our Solutions" 9-card grid → Ask AI row + repeated stats → footer. The reference's video cards and sticky mini-form are NOT replicated (no RI videos; standard RI lead form kept, as on the hub).
+- RI BUILD: INDEXES registry + build_index() added to pages_casestudies3.py (run `python3 pages_casestudies3.py <index-slug>`). Each page: hub-style hero (category H1/sub, first matching case's photo), filter sidebar with the current category's link marked active, the category's OWN documented cases as cards (mapped from each case's recorded service/metric/industry — 36 assignments across 17 pages), centred category prose + 6-item toolkit, solutions3 grid, stats band, Ask AI, lead form. FOUR categories have NO documented RI case (amazon-seo, llm, gaming-seo, fantasy-sports): those pages carry an honest "No published case studies in this category yet" panel plus the full 18-case explore grid — nothing invented.
+- /seo-case-studies/ (ddc1d7ab): 4 cards — Booking.com, Current Bank, The Vitamin Shoppe, Floyd. All checks clean (favicon/root false positives aside).
+
+### R-368 — 2026-12-02 — /aso-case-studies/ (f7db1e5a)
+- 2 cards: Monzo Bank, Adzuna. All checks clean; parity in the R-384 sweep.
+
+### R-369 — 2026-12-02 — /cro-case-studies/ (f3903a2b)
+- 3 cards: OpenCare (conversion +240% on record), IDEO (UX), Adobe (page speed). All checks clean.
+
+### R-370 — 2026-12-02 — /local-seo-case-studies/ (bfcfd850)
+- 1 card: Instacart (+2,200% revenue). All checks clean.
+
+### R-371 — 2026-12-02 — /content-writing-case-studies/ (006cf9e1)
+- 2 cards: BYJU'S, Monzo Bank. All checks clean.
+
+### R-372 — 2026-12-02 — /website-development-case-studies/ (0e90aac5)
+- 3 cards: Adobe, IDEO, SetApp. All checks clean.
+
+### R-373 — 2026-12-02 — /amazon-seo-case-studies/ (451b8582)
+- EMPTY category (no documented RI Amazon case): honest empty panel + all-18 explore grid. All checks clean.
+
+### R-374 — 2026-12-02 — /link-building-case-studies/ (0f8e025c)
+- 4 cards: BYJU'S, Fabletics, The Vitamin Shoppe, Floyd. All checks clean.
+
+### R-375 — 2026-12-02 — /llm-case-studies/ (9b416a53)
+- EMPTY category (no documented RI AI-search case): honest empty panel + all-18 explore grid. All checks clean.
+
+### R-376 — 2026-12-02 — /website-traffic-case-studies/ (83cac8b2)
+- 3 cards: Booking.com, BYJU'S, Fabletics. All checks clean.
+
+### R-377 — 2026-12-02 — /revenue-growth-case-studies/ (5ca554e7)
+- 4 cards: Instacart, MyVitaminStore.pk, 123Reg, Floyd. All checks clean.
+
+### R-378 — 2026-12-02 — /leads-generation-case-studies/ (09b8f2e7)
+- 3 cards: Casper, OpenCare, BioDigital. All checks clean.
+
+### R-379 — 2026-12-02 — /app-downloads-case-studies/ (afa50902)
+- 3 cards: Monzo Bank, Adzuna, Current Bank. All checks clean.
+
+### R-380 — 2026-12-02 — /product-sales-case-studies/ (ca3e1654)
+- 2 cards: MyVitaminStore.pk, 123Reg. All checks clean.
+
+### R-381 — 2026-12-02 — /travel-industry-seo-case-studies/ (3289021f)
+- 2 cards: Booking.com, Qatar Airways. All checks clean.
+
+### R-382 — 2026-12-02 — /gaming-seo-case-studies/ (cbc2be3e)
+- EMPTY category (no documented RI gaming case): honest empty panel + all-18 explore grid. All checks clean.
+
+### R-383 — 2026-12-02 — /fantasy-sports-case-studies/ (bc52c1a8)
+- EMPTY category (no documented RI fantasy-sports case): honest empty panel + all-18 explore grid. All checks clean.
+
+### R-384 — 2026-12-02 — Index programme close: parity 17/17 + visual QA (2 fixes → R-385)
+- Full live byte-parity sweep: 17/17 MATCH. Browser visual QA of /seo-case-studies/: layout fully confirmed (hero, pre-expanded filters, 4 cards, centred sections with orange rules, toolkit, solutions grid, stats, Ask AI, lead form). Two fixable issues found: (1) the Solutions accordion list was clipped mid-item by its 300px scroll cap; (2) each index hero photo duplicated its first case card's photo. (The Vitamin Shoppe card's lack of a green figure is NOT a defect — that case is qualitative, with no percentage on record.)
+- SITE STATE: 218 of 242 pages built. Remaining on the generated template: 24 pages — the 11 industry case-study indexes + 13 *-clients pages.
+
+### R-385 — 2026-12-02 — QA fixes: accordion height + hero photo de-duplication
+- HUB_CSS: .csacc-b max-height 300px → 480px so the 9-item Solutions list displays in full (the 18-item Brands list still scrolls, as intended). _idx_hero: hero photo now uses the category's SECOND case photo (or the hub photo for single-case and empty categories) so it never duplicates the first card.
+- Hub + all 17 indexes rebuilt and re-pushed (7 batches); live parity re-verified 18/18. Next register number: R-386.
