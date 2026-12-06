@@ -403,3 +403,7 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 - GSC: property verified via Cloudflare, sitemap in (242 URLs). Bing: imported from GSC, sitemap in (242 URLs). GA4: property "Rank Intelligence", ID G-67YLB2BBTT — the tag is now live on all 242 pages (+404), and every confirmed enquiry fires a generate_lead event for conversion tracking. A script-indexing bug introduced by the head tag was caught in verification and fixed at the root (body-only script extraction in build_core) before pushing; parity 242/242.
 - Launch list status: enquiry form DONE (R-420/R-421), analytics/search consoles DONE (R-422). Only footer social-handle links remain — needs the user's real profile URLs. Next register number: R-423.
 - Everything else stands as of R-418/R-419 (icons) and R-416 (full audit passed).
+
+## Latest — R-423 (2026-12-06) — Social links live; THE LAUNCH LIST IS COMPLETE
+- All six footer social icons now link to the real profiles (Facebook, LinkedIn, Instagram, X @rankintelligence-hq, YouTube, Pinterest) on all 242 pages; parity 242/242.
+- Launch list closed: (1) enquiry form → Resend → contact@ inbox, tested end-to-end (R-420/R-421); (2) GA4 tag live site-wide with generate_lead conversion events, GSC + Bing verified with sitemaps (R-422); (3) social handles (R-423). The website is complete and launch-ready in all aspects: 242 pages, full audit passed, no noindex anywhere, design + icons consistent. Next register number: R-424.
