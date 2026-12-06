@@ -398,3 +398,8 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 - The lead form now genuinely sends: Cloudflare Pages Function (functions/api/lead.js) → Resend → contact@rankintelligence.net, Reply-To set to the visitor. Resend domain verified (Titan Mail untouched); API key held as a Cloudflare env var, never in the repo. Success message shows only on a confirmed send; failures offer WhatsApp instead. All 242 pages rebuilt/pushed; API + browser end-to-end tests passed; live parity 242/242. Two test enquiries await the user's inbox check (delete them).
 - Still queued from the launch list: GA4 + Search Console + Bing submissions, and footer social-handle links. Next register number: R-422.
 - Everything else stands as of R-418/R-419 (icons) and R-416 (full audit passed).
+
+## Latest — R-422 (2026-12-06) — GA4 + GSC + Bing DONE
+- GSC: property verified via Cloudflare, sitemap in (242 URLs). Bing: imported from GSC, sitemap in (242 URLs). GA4: property "Rank Intelligence", ID G-67YLB2BBTT — the tag is now live on all 242 pages (+404), and every confirmed enquiry fires a generate_lead event for conversion tracking. A script-indexing bug introduced by the head tag was caught in verification and fixed at the root (body-only script extraction in build_core) before pushing; parity 242/242.
+- Launch list status: enquiry form DONE (R-420/R-421), analytics/search consoles DONE (R-422). Only footer social-handle links remain — needs the user's real profile URLs. Next register number: R-423.
+- Everything else stands as of R-418/R-419 (icons) and R-416 (full audit passed).
