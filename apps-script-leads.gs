@@ -1,23 +1,45 @@
-// Rank Intelligence — enquiry collector
-// Paste into the Apps Script project attached to a Google Sheet
-// (create a Sheet named "Rank Intelligence Leads" first, then
-// Extensions > Apps Script, replace all code with this).
-// Deploy: Deploy > New deployment > Web app > Execute as: Me >
-// Who has access: Anyone. Copy the Web app URL — that becomes the
-// APPS_SCRIPT_URL environment variable in Cloudflare Pages.
+// Rank Intelligence — enquiry collector (v2: maps values by column NAME)
+// Paste into the Apps Script project attached to the "Rank Intelligence
+// Leads" Sheet (Extensions > Apps Script, replace all code with this).
+// Then: Deploy > Manage deployments > pencil icon > Version: New version
+// > Deploy — the Web app URL stays the same, so APPS_SCRIPT_URL in
+// Cloudflare does not change.
+// The script reads the header names in row 1 and places each value under
+// its matching column, so columns can be reordered safely. If row 1 is
+// empty, the standard headers are written first.
+var HEADERS = ['Submitted at', 'Name', 'Email', 'WhatsApp', 'Website',
+  'About the business', 'SEO managed', 'Services', 'Page', 'Source'];
+var FIELD_BY_HEADER = {
+  'Submitted at': 'submitted_at',
+  'Name': 'name',
+  'Email': 'email',
+  'WhatsApp': 'phone',
+  'Website': 'url',
+  'About the business': 'business',
+  'SEO managed': 'managed',
+  'Services': 'services',
+  'Page': 'page',
+  'Source': 'source'
+};
 function doPost(e) {
   var lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
     var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
     var d = JSON.parse(e.postData.contents);
+    var headers;
     if (sheet.getLastRow() === 0) {
-      sheet.appendRow(['Submitted at', 'Name', 'Email', 'WhatsApp', 'Website',
-        'About the business', 'SEO managed', 'Services', 'Page', 'Source']);
+      sheet.appendRow(HEADERS);
       sheet.setFrozenRows(1);
+      headers = HEADERS;
+    } else {
+      headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0];
     }
-    sheet.appendRow([d.submitted_at, d.name, d.email, d.phone, d.url,
-      d.business, d.managed, d.services, d.page, d.source]);
+    var row = headers.map(function (h) {
+      var key = FIELD_BY_HEADER[h];
+      return key ? (d[key] || '') : '';
+    });
+    sheet.appendRow(row);
     return ContentService
       .createTextOutput(JSON.stringify({ success: true }))
       .setMimeType(ContentService.MimeType.JSON);
