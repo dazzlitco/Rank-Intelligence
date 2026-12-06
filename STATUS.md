@@ -393,3 +393,8 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 ## Latest — R-418/R-419 (2026-12-03) — Solutions + Industries icons on all internal pages
 - User-directed: the shared Solutions cards (12) and Industries tiles (16) now carry topic-mapped icons (lavender chip, navy line icon, green on hover) on all 165 internal pages that have these sections — services, industries, locations, pricing (incl. the More Plans grids), standalone and all case-study hub/index/clients pages. Homepage untouched, as directed. Browser QA passed on the Local SEO sample; live parity 165/165. Next register number: R-420.
 - Everything else stands as of R-416/R-417 (full audit passed, 242/242).
+
+## Latest — R-420/R-421 (2026-12-05) — Enquiry form LIVE via Resend
+- The lead form now genuinely sends: Cloudflare Pages Function (functions/api/lead.js) → Resend → contact@rankintelligence.net, Reply-To set to the visitor. Resend domain verified (Titan Mail untouched); API key held as a Cloudflare env var, never in the repo. Success message shows only on a confirmed send; failures offer WhatsApp instead. All 242 pages rebuilt/pushed; API + browser end-to-end tests passed; live parity 242/242. Two test enquiries await the user's inbox check (delete them).
+- Still queued from the launch list: GA4 + Search Console + Bing submissions, and footer social-handle links. Next register number: R-422.
+- Everything else stands as of R-418/R-419 (icons) and R-416 (full audit passed).
