@@ -407,3 +407,6 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 ## Latest — R-423 (2026-12-06) — Social links live; THE LAUNCH LIST IS COMPLETE
 - All six footer social icons now link to the real profiles (Facebook, LinkedIn, Instagram, X @rankintelligence-hq, YouTube, Pinterest) on all 242 pages; parity 242/242.
 - Launch list closed: (1) enquiry form → Resend → contact@ inbox, tested end-to-end (R-420/R-421); (2) GA4 tag live site-wide with generate_lead conversion events, GSC + Bing verified with sitemaps (R-422); (3) social handles (R-423). The website is complete and launch-ready in all aspects: 242 pages, full audit passed, no noindex anywhere, design + icons consistent. Next register number: R-424.
+
+## Latest — R-424 (2026-12-06) — Enquiries mirror into a Google Sheet as well
+- The lead endpoint now also appends every enquiry to the "Rank Intelligence Leads" Google Sheet (columns mapped by header name; phone numbers protected from formula parsing). Verified end-to-end by Muse reading the Sheet: test rows land correctly in all 10 columns, and the same enquiries still arrive by email at contact@rankintelligence.net. Three TEST rows in the Sheet are marked safe to delete. Next register number: R-425.
