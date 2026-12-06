@@ -1,4 +1,4 @@
-// Rank Intelligence — enquiry collector (v2: maps values by column NAME)
+// Rank Intelligence — enquiry collector (v3: maps values by column NAME)
 // Paste into the Apps Script project attached to the "Rank Intelligence
 // Leads" Sheet (Extensions > Apps Script, replace all code with this).
 // Then: Deploy > Manage deployments > pencil icon > Version: New version
@@ -37,7 +37,11 @@ function doPost(e) {
     }
     var row = headers.map(function (h) {
       var key = FIELD_BY_HEADER[h];
-      return key ? (d[key] || '') : '';
+      var v = key ? (d[key] || '') : '';
+      // Values starting with + = - @ (e.g. international phone numbers
+      // like +44...) would be parsed as formulas — force plain text.
+      if (typeof v === 'string' && /^[+=@-]/.test(v)) v = "'" + v;
+      return v;
     });
     sheet.appendRow(row);
     return ContentService
