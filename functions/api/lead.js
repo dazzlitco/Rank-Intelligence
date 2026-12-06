@@ -1,6 +1,7 @@
 // Rank Intelligence — enquiry form endpoint (Cloudflare Pages Function)
 // Sends each validated enquiry to contact@rankintelligence.net via Resend.
 // Requires the RESEND_API_KEY environment variable (Pages project settings).
+// Optional: APPS_SCRIPT_URL mirrors each enquiry into a Google Sheet.
 // Until it is set, returns 503 so the form shows an honest fallback
 // message instead of a fake success.
 export async function onRequestPost(context) {
@@ -52,6 +53,27 @@ export async function onRequestPost(context) {
       })
     });
     if (!r.ok) return json({ ok: false, error: 'send_failed' }, 502);
+    // Also record the enquiry in the Google Sheet, when configured
+    // (APPS_SCRIPT_URL env var). Fire-and-forget via waitUntil: a sheet
+    // problem must never fail an enquiry that already reached the inbox.
+    if (env.APPS_SCRIPT_URL) {
+      const payload = {
+        submitted_at: new Date().toISOString(),
+        name, email,
+        phone: clean(data.phone, 60),
+        url,
+        business: clean(data.business, 2000),
+        managed: clean(data.managed, 120),
+        services,
+        page: clean(data.page, 300),
+        source: 'website-lead-form'
+      };
+      context.waitUntil(fetch(env.APPS_SCRIPT_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      }).catch(() => {}));
+    }
     return json({ ok: true });
   } catch { return json({ ok: false, error: 'send_failed' }, 502); }
 }
