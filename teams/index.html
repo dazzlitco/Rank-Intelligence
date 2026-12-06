@@ -442,7 +442,7 @@ nav.main .megacol a .mi{display:inline-flex;flex:none;opacity:.5;color:#102088;t
 nav.main .megacol a:hover .mi{opacity:1;color:#00A651;transform:translateX(2px)}
 .mfanim{margin:-2px 0 10px;opacity:.95}
 .mfanim svg{display:block;width:100%;height:64px}
-.mf-draw{stroke-dasharray:7 6;animation:mfDash 1.4s linear infinite}
+.mf-draw{stroke-dasharray:10 7;animation:mfDash 1.1s linear infinite}
 .mf-draw2{stroke-dasharray:7 6;animation:mfDash 2.2s linear infinite reverse}
 @keyframes mfDash{to{stroke-dashoffset:-26}}
 .mf-pulse{transform-box:fill-box;transform-origin:center;animation:mfPulse 2.2s ease-in-out infinite}
@@ -642,7 +642,7 @@ form.addEventListener('submit',function(e){e.preventDefault();var ok=true;
 form.querySelectorAll('[required]').forEach(function(inp){var er=inp.parentElement.querySelector('.err');
 var bad=!inp.value.trim()||(inp.type==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(inp.value))||(inp.type==='url'&&inp.value.indexOf('.')<0);
 if(er)er.textContent=bad?'Please enter a valid value.':'';if(bad)ok=false});
-if(!ok)return;form.innerHTML='<div class="ok" role="status"><strong>Thanks — request received.</strong><br>Our team will review your website and reply with your free proposal.</div>'});
+if(!ok)return;var btn=form.querySelector('button[type=submit]');var orig=btn.innerHTML;btn.disabled=true;btn.textContent='Sending…';var svcs=[];form.querySelectorAll('input[name=svc]:checked').forEach(function(c){svcs.push(c.value)});var hp=form.querySelector('input[name=company_website_alt]');var payload={name:document.getElementById('lf-name').value.trim(),email:document.getElementById('lf-email').value.trim(),phone:document.getElementById('lf-phone').value.trim(),url:document.getElementById('lf-url').value.trim(),business:document.getElementById('lf-biz').value.trim(),managed:document.getElementById('lf-manage').value,services:svcs,page:location.href,company_website_alt:hp?hp.value:''};fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}).then(function(r){return r.json()}).then(function(d){if(!d.ok)throw new Error('send');form.innerHTML='<div class="ok" role="status"><strong>Thanks — request received.</strong><br>Our team will review your website and reply with your free proposal.</div>'}).catch(function(){btn.disabled=false;btn.innerHTML=orig;var se=document.getElementById('lf-senderr');if(se){se.hidden=false;se.scrollIntoView({behavior:'smooth',block:'center'})}});});
 });
 </script>
 <script data-x="mega-js">
