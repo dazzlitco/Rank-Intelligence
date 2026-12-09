@@ -410,3 +410,7 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 
 ## Latest — R-424 (2026-12-06) — Enquiries mirror into a Google Sheet as well
 - The lead endpoint now also appends every enquiry to the "Rank Intelligence Leads" Google Sheet (columns mapped by header name; phone numbers protected from formula parsing). Verified end-to-end by Muse reading the Sheet: test rows land correctly in all 10 columns, and the same enquiries still arrive by email at contact@rankintelligence.net. Three TEST rows in the Sheet are marked safe to delete. Next register number: R-425.
+
+## Latest — R-425 (2026-12-09) — OG tags + schema sitewide (technical SEO gaps closed)
+- Every page now carries Open Graph + Twitter Card tags with a branded 1200x630 image served from /og-image, plus structured data: Organization (all 242), Service (57 service pages), FAQPage (157 pages, generated from each page's own visible FAQs), WebSite (homepage). All 457 JSON-LD blocks validated. Live parity 242/242.
+- Remaining optimization work is the keyword programme (Phases 1-4: Semrush research, topical map, blog content plan, per-page optimization) — waiting on the user's Semrush access. Next register number: R-426.
