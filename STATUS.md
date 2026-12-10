@@ -414,3 +414,6 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 ## Latest — R-425 (2026-12-09) — OG tags + schema sitewide (technical SEO gaps closed)
 - Every page now carries Open Graph + Twitter Card tags with a branded 1200x630 image served from /og-image, plus structured data: Organization (all 242), Service (57 service pages), FAQPage (157 pages, generated from each page's own visible FAQs), WebSite (homepage). All 457 JSON-LD blocks validated. Live parity 242/242.
 - Remaining optimization work is the keyword programme (Phases 1-4: Semrush research, topical map, blog content plan, per-page optimization) — waiting on the user's Semrush access. Next register number: R-426.
+
+## Latest — R-426 (2026-12-10) — Keyword programme started: Semrush pilot data in, plan drafted
+- Semrush access via T4Toolz confirmed (all 10 tools work through the dashboard; avoid the free-tool pages). Pilot research done for the flagship SEO cluster across 9 countries at KD<20. KEYWORD_PLAN.md holds the data, page assignments and ranked new-page candidates (white label, UK/UAE/SG locations first). Fastest likely win: "ai seo services" (5.4K volume, KD 7) onto the existing /ai-seo-services/ page. Next: remaining cluster research batches, then topical map, blog calendar, optimisation passes. Next register number: R-427.
