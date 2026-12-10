@@ -81,3 +81,35 @@ ai seo services (I), seo for google sites 2,900/KD13 (I), professional seo servi
 4. Content marketing cluster. 5. PPC/Google Ads cluster. 6. Technical SEO / audit cluster.
 7. Industries batch (27 pages). 8. Locations batch (remaining US cities + UK/AE/SG/CA candidates).
 9. Tools cluster. 10. India full pull. Then Phase 2 topical map, Phase 3 blog calendar, Phase 4 optimisation passes.
+
+---
+
+# Batch 2 (2026-12-10) — Local SEO + AI/LLM SEO clusters
+
+## Cluster A — Local SEO
+**Heads (vol/KD):** US local seo services 27,100/27 · local seo company 14,800/38 · google business profile optimization 4,400/25 · google maps seo 2,400/55. UK 5,400/16 · 2,900/21 · 170/53 · 390/41. CA 2,400/23 · 2,400/22. AU 2,900/28 · **local seo company 1,900/13** · 260/45 · 210/30. IN 1,900/24 · 390/28. NZ/ZA/AE/SG heads negligible (SG demand sits in the city term below).
+**Winnable layer (KD<20), mapped:**
+- white label local seo services US 1,900/18 + UK 590/19 + AU 590/17 → strengthens the white-label page case (now #1 new page).
+- local seo companies near me US 1,300/KD7, transactional, CPC $20.49 → /local-seo/ + location pages angle.
+- google maps seo services US 1,300/16 → GBP/Maps angle; candidate dedicated GBP-optimisation page (head 4,400/KD25).
+- best local seo service US 720/19, AU 880/15 → comparison content + /local-seo/ support.
+- Houston-metro suburb demand is real: Sugar Land 880+590, Katy 590+480, The Woodlands 590+590, Clearwater 590+480 (KD 4–10) → secondary targets on the Houston/Tampa location pages. Tampa company 480/19, Atlanta 480/16, Alexandria VA 390/6 → existing pages.
+- UK: local seo services in uk 1,300/9 · local seo optimisation services 720/17 (UK spelling!) · for small business 720/19 · for law firms 390/19 (T) · London company terms 480/19 + 390/13.
+- CA: Toronto 880/10 · Calgary 320/11 · Edmonton 390/11 · small business 390/10. AU: **seo services in sydney 2,400/18** · local seo company 1,000/13 · Sydney 390/17 + company sydney 320/12 · Gold Coast 260/10 → Sydney page candidate.
+- SG local seo services in singapore 3,600/19 · AE local seo services in dubai 170/10 · IN Noida 1,000/19, Mumbai 390/14, Pune 390/14.
+- Blog/questions: how to find/choose the best local seo company (70/12, 40/15), GBP checklist 210/7 + tips 260/8, optimize google business profile 260/12.
+
+## Cluster B — AI/LLM SEO
+**Heads:** brutal except one — US ai seo 12,100/KD67 · generative engine optimization 9,900/KD75 · ai search optimization 5,400/KD55 · **llm seo 1,900/KD23** (the soft head; CA 260/27). UK ai seo 2,900/59, GEO 1,600/68. IN ai seo 4,400/77, GEO 1,900/63. NZ/ZA/AE: no low-KD AI demand yet.
+**Read:** the niche is young — 217 KD<20 terms under the "ai search optimization" seed alone. Own the long tail now before KD inflates.
+**Money terms (KD<20):** ai seo services US 5,400/7 (CPC $25.03) → /ai-seo-services/ · ai search optimization services 1,000/19 (CPC $26.29) → same page secondary · llm seo agency 590/16 (CPC $26.68) + llm seo services 480/11 + llm seo consultant 140/8 → /llm-seo-services/ · ai seo agency AU 1,000/19, UK 390/18 · ai search engine optimization UK 880/9 · ai seo singapore 140/10.
+**Tool-intent flood → /tools/ + blog:** ai seo tool 2,900/8 · best ai seo tools 1,900/4 (listicle) · free ai seo tool 720/10 · llm seo tools/checkers/trackers (480/19, 320/5, 390/11…) → map to the AI-visibility tool page + a tools roundup article.
+**GEO content (first-mover blog):** GEO best practices financial services 2,400/9 · GEO law firms 2026 1,300/17 · how to measure GEO success 260/4 · GEO vs SEO 140/11 · what is ai seo 720/18 (pillar) · how to adapt SEO budget for AI search 320/13.
+
+## Updated priorities after Batch 2
+1. Optimise /ai-seo-services/ + /llm-seo-services/ first (KD 7–23, CPC $25+ — fastest money).
+2. Build the white-label page (demand now proven in 3 countries × 2 clusters).
+3. UK London + Sydney + Singapore + Dubai/Abu Dhabi location pages (in that order).
+4. Retarget US location pages onto city variants; Houston/Tampa pages absorb suburb terms.
+5. Blog wave 1 from GEO/AI questions (what is ai seo, GEO best practices, best ai seo tools).
+**Next batches:** E-commerce/Shopify + Content Marketing, then PPC + Technical, then Industries + Locations + Tools.

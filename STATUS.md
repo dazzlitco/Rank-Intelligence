@@ -417,3 +417,6 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 
 ## Latest — R-426 (2026-12-10) — Keyword programme started: Semrush pilot data in, plan drafted
 - Semrush access via T4Toolz confirmed (all 10 tools work through the dashboard; avoid the free-tool pages). Pilot research done for the flagship SEO cluster across 9 countries at KD<20. KEYWORD_PLAN.md holds the data, page assignments and ranked new-page candidates (white label, UK/UAE/SG locations first). Fastest likely win: "ai seo services" (5.4K volume, KD 7) onto the existing /ai-seo-services/ page. Next: remaining cluster research batches, then topical map, blog calendar, optimisation passes. Next register number: R-427.
+
+## Latest — R-427 (2026-12-10) — Keyword Batch 2 done (Local + AI/LLM)
+- Local and AI/LLM clusters researched across 9 countries at KD<20 and merged into KEYWORD_PLAN.md. Standouts: white-label demand proven in 3 countries; Sydney 2.4K/KD18; AI long tail wide open (llm seo head only KD23; ai seo services 5.4K/KD7). Action order set: AI/LLM page optimisation first, then white-label page, then UK/Sydney/SG/UAE location pages, US location retargeting, blog wave 1. Next research: E-commerce/Shopify + Content Marketing. Next register number: R-428.
