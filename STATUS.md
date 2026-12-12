@@ -432,3 +432,6 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 
 ## Latest — R-431 (2026-12-12) — Phase 2 topical map done
 - TOPICAL_MAP.md assigns primary/secondary keyword targets to all 242 pages, with 7 cannibalisation separations, ranked new-page gaps (white label first) and 4 optimisation waves. Next: Phase 3 blog content calendar, then Phase 4 Wave 1 optimisation. Next register number: R-432.
+
+## Latest — R-432 (2026-12-12) — Phase 3 blog plan done
+- BLOG_PLAN.md: Wave 1 of 12 articles (AI/GEO-led), cluster backlog, pillars, article spec and publishing mechanics. All targets carry real Semrush volume/KD. Next: Phase 4 Wave 1 — optimise AI/LLM + content + e-commerce/shopify + local + PPC + audit pages, build the white-label page, publish first articles. Next register number: R-433.

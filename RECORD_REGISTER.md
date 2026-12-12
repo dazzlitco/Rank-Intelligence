@@ -2227,3 +2227,9 @@ Maintained by: Muse, for the user
 - 7 cannibalisation flags documented with separations (flagship trio, content pair, amazon pair, healthcare trio, e-commerce pair, local trio, AI pair).
 - New-page gaps ranked: white label (#1), UK locations (London first), Sydney/Singapore/Dubai-Abu Dhabi, WooCommerce SEO, GBP page, free-audit + schema tool pages, Canada cities.
 - Optimisation waves sequenced: Wave 1 = AI/LLM + content + e-commerce/shopify + local + PPC + audit + white-label build; blog (Phase 3) alongside. Next register number: R-432.
+
+### R-432 — 2026-12-12 — Phase 3 blog content plan complete (BLOG_PLAN.md)
+- Wave 1 = 12 articles from captured informational/question keywords (what is ai seo 720/18, GEO best practices financial services 2.4K/9, best ai seo tools 1.9K/4, ChatGPT/Perplexity optimisation 1.3K/11, GBP checklist, best local seo tools 1.6K/13, ecommerce platform comparison, ecommerce seo guide 590/7, technical audit checklist 1.6K/13, GEO for law firms 1.3K/17, AI budget adaptation, seo for google sites 2.9K/13), each mapped to the money page it feeds.
+- Cluster backlog (AI/GEO, local/GBP, e-commerce, technical/audit, content, PPC, industry guides, tools comparisons) + 3 pillars + whitepapers as top-of-funnel hubs.
+- Article spec: 1,500-2,500 words, original, FAQ block, internal links up/across, author "Rank Intelligence Team" (no invented person), 2/week cadence alongside optimisation Wave 1. Publishing mechanics defined (pages_blog3.py builder, blog index rebuild, sitemap +1 per article).
+- Next: Phase 4 Wave 1 optimisation + white-label page build + first blog articles. Next register number: R-433.
