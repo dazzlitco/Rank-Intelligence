@@ -144,3 +144,26 @@ ai seo services (I), seo for google sites 2,900/KD13 (I), professional seo servi
 **Money terms → /seo-audit/ + /technical-seo-services/:** professional seo audit services 720/12 · ecommerce seo audit services 590/19 · white label seo audit services 140/9 (CPC $22) · b2b seo audit 140/9.
 **Lead magnets:** free website seo audit 2.4K/**KD3** → free-audit offer/tool angle (we have working tools; an audit-checker page could capture this) · seo technical audit checklist 1.6K/13 → blog + downloadable-style article · how to do a seo technical audit 110/11.
 **Next batches:** Industries (27 pages) + Locations (remaining US cities + UK/AE/SG/CA/AU candidates) + Tools. Then Phase 2 topical map.
+
+---
+
+# Batch 5 (2026-12-12) — Industries/Locations/Tools — PARTIAL, ON HOLD
+T4Toolz sign-in expired, user re-signed in, Run A US captured; then all 3 Semrush servers began returning "Please try with another server" (sign-in intact, account active — server/credits issue). Held per user rule pending their fix/bypass decision.
+**Run A — Industries, US (volume/KD/CPC):** law firm seo 9,900/46/$37.92 · seo for law firms 6,600/52 · dental seo 5,400/31/$34 · seo for dentists 4,400/35 · healthcare seo 4,400/37 · roofing seo 4,400/37 · b2b seo 4,400/40 · medical seo 2,900/31 · seo for plumbers 2,900/20 · contractor seo 2,900/**19** · automotive seo 2,900/20 · saas seo 2,400/45 · real estate seo 2,400/**18** · restaurant seo 1,900/37 · seo for car dealerships 1,900/**13** · seo for hotels 1,900/**13** · seo for photographers 1,900/25 · seo for restaurants 1,600/27 · plumbing seo 1,600/37 · travel seo 1,600/24 · doctor seo 1,300/**KD4**/$20.97 · seo for gyms 1,300/21 · insurance seo 1,000/25 · education seo 720/51 · fashion seo 260/34 · fitness seo 260/19 · wedding seo 170/20. (cannabis–accountants chunk to recapture.)
+**Run C NZ sample:** seo services in auckland 390/KD28.
+**Outstanding:** Run A UK, Run B (US cities), Run C UK/AE/SG/CA/AU/ZA recapture, Run D tools US+UK, Run E long-tail.
+**Read so far:** industry heads are mostly KD 20–50 — the winnable layer is the "seo services for <industry>" variants from the pilot; soft heads: doctor seo KD4, car dealerships/hotels KD13, real estate KD18, contractor KD19.
+
+---
+
+# Batch 5 COMPLETED (2026-12-12) — supersedes the PARTIAL note above
+User fixed the T4Toolz server issue; all runs captured. **Phase 1 research is complete.**
+
+**Phrasing lesson (critical):** exact wording swings KD wildly — "seo company london" 5.4K/KD16 (pilot) vs "seo company in london" 1.6K/KD50 (bulk); "seo services calgary" 1.3K/KD11 vs "seo services in calgary" 1.3K/KD29. Titles/H1s must use the low-KD phrasing.
+**Industries:** UK far softer than US — b2b seo UK 1,000/KD7, fintech seo UK 590/9, seo for plumbers UK 1,300/13, law firm seo UK 1,300/18, seo for accountants UK 1,600/17, seo for dentists UK 1,300/15. US soft heads: doctor seo 1,300/KD4, cannabis seo 1,300/12, fintech seo 1,300/13, hotels + car dealerships 1,900/13, chiropractor 1,900/19, contractor 2,900/19, real estate 2,400/18. Long-tail service variants KD 9–19 (healthcare seo services 1.3K/17, law firm seo services 880/18, dental marketing seo 1.6K/16).
+**US cities (remaining):** soft company terms — Minneapolis 320/KD6, Baltimore 480/7, Indianapolis 480/8, New Orleans 480/11 (services 260/KD1), Virginia 390/14, Tampa 590/17, Arlington 170/15. Hard: Jacksonville 590/40, Cincinnati 260/29.
+**International cities:** Leeds 720/16, Edinburgh 480/14, Bristol 590/16, Glasgow 170/15 (UK second tier winnable; London/Manchester hard on "in" phrasing). Dubai company 5,400/KD n/a, Abu Dhabi company 590/19. Singapore 1,300/KD n/a. CA/AU city heads KD 28–55 — use pilot phrasings. Cape Town company 1,900/KD n/a.
+**Tools:** heads brutal (seo tools 1.5M/KD95, word counter 1M/79) but open pockets our tool pages can win: local business schema generator 720/**KD1**, robots txt generator 880/**KD0**, hreflang generator 1,600/**KD0**, llm visibility checker 260/**KD0**, roas calculator 1,300/20 (UK 590/16), schema generator UK 590/KD2, faq schema generator UK 260/19. Tool-intent long tail: ai seo tool 2.9K/8, best ai seo tools 1.9K/4, best local seo tools 1.6K/13.
+
+## Phase 1 complete — next: Phase 2 topical map
+Assign every page its primary + secondary keyword, flag cannibalisation and missing support pages, then Phase 3 blog calendar, Phase 4 optimisation waves (AI/LLM + content + white-label build first).

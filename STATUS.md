@@ -426,3 +426,6 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 
 ## Latest — R-429 (2026-12-12) — Keyword Batch 4 done (PPC + Technical/Audit)
 - PPC and Technical/Audit clusters merged into KEYWORD_PLAN.md. Standouts: UK PPC wide open (ppc agency 12.1K/KD13); white-label demand now proven in 4 clusters; free website seo audit 2.4K/KD3 as a lead-magnet angle. Next research: Industries + Locations + Tools, then Phase 2 topical map. Next register number: R-430.
+
+## Latest — R-430 (2026-12-12) — Phase 1 keyword research COMPLETE
+- All 5 batches done across 9 countries at KD<20; KEYWORD_PLAN.md is the full data + assignments foundation. Phrasing lesson: low-KD wording must go in titles/H1s. Next: Phase 2 topical map for all 242 pages, then blog calendar, then optimisation waves (AI/LLM + content pages and the white-label build first). Next register number: R-431.
