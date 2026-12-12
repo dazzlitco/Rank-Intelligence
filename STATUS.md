@@ -420,3 +420,6 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 
 ## Latest — R-427 (2026-12-10) — Keyword Batch 2 done (Local + AI/LLM)
 - Local and AI/LLM clusters researched across 9 countries at KD<20 and merged into KEYWORD_PLAN.md. Standouts: white-label demand proven in 3 countries; Sydney 2.4K/KD18; AI long tail wide open (llm seo head only KD23; ai seo services 5.4K/KD7). Action order set: AI/LLM page optimisation first, then white-label page, then UK/Sydney/SG/UAE location pages, US location retargeting, blog wave 1. Next research: E-commerce/Shopify + Content Marketing. Next register number: R-428.
+
+## Latest — R-428 (2026-12-12) — Keyword Batch 3 done (E-commerce + Content)
+- E-commerce/Shopify and Content Marketing clusters merged into KEYWORD_PLAN.md. Standouts: seo content writing services head is only KD9 (2.9K US) — content pages join the first optimisation wave; WooCommerce SEO is a new-page candidate (1.3K/KD10); amazon seo head soft at KD27. Next research: PPC + Technical/Audit. Next register number: R-429.

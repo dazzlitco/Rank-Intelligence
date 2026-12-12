@@ -113,3 +113,19 @@ ai seo services (I), seo for google sites 2,900/KD13 (I), professional seo servi
 4. Retarget US location pages onto city variants; Houston/Tampa pages absorb suburb terms.
 5. Blog wave 1 from GEO/AI questions (what is ai seo, GEO best practices, best ai seo tools).
 **Next batches:** E-commerce/Shopify + Content Marketing, then PPC + Technical, then Industries + Locations + Tools.
+
+---
+
+# Batch 3 (2026-12-12) — E-commerce/Shopify + Content Marketing clusters
+
+## Cluster C — E-commerce/Shopify SEO
+**Heads (US):** ecommerce seo 14.8K/KD54 · shopify seo 8.1K/KD81 (brutal) · amazon seo 3.6K/KD27 (soft) · woocommerce seo 2.4K/KD53 (but UK 390/KD16, CA 70/KD5).
+**Money terms (KD<20) → existing pages:** ecommerce seo agency 6.6K/8 → /e-commerce-seo/ · shopify seo agency 3.6K/16 (pilot read KD12 — figures move; recheck at optimisation time) + consultant 2.9K/13 + expert 1.9K/16 → /shopify-seo-services/ · amazon seo services 1.9K/10 + agency 880/18 (CPC $44) → /amazon-seo-services/ · UK shopify seo agency 2.4K/9 · AU ecommerce seo agency 2.4K/17, services 1.9K/15, Melbourne 720/13 · AE ecommerce seo services 720/5 · IN ecommerce seo services 1.0K/11.
+**New-page candidate:** WooCommerce SEO (company 1.3K/KD10, agency 720/KD5, experts 590/13 — only a development page exists). Magento angle: magento ecommerce seo 880/14 (development page exists; SEO section or page later).
+**Blog:** which ecommerce platform is best for seo 720/25 · ecommerce seo guide 590/7 · what is ecommerce seo 260/19 · is shopify bad/good for seo 170/17+16 · ecommerce seo case study 1.0K/1 (case-study hub angle).
+
+## Cluster D — Content Marketing
+**Heads are soft:** seo content writing services US 2.9K/**KD9**, UK 1.6K/10 · content marketing services UK 4.4K/KD14, AU 1.6K/17, US 12.1K/34 · content marketing agency SG 3.6K/KD14, CA 1.0K/17, IN 720/19 · blog writing services UK 880/10 (US head 2.4K/28).
+**Money terms → existing pages:** seo content writing service 1.3K/17 (CPC $16.83) + seo friendly content writing 1.0K/15 → /seo-content-writing-services/ (fast win — head itself is KD9) · blog writing service 1.3K/19 + seo blog writing services 1.3K/18 → /content-writing-services/ angle · b2b content marketing agencies 590/18 (CPC $36.67) + financial services content 590/15 → /content-marketing-services/ · AE content marketing services dubai 720/17 · IN content marketing services agency 1.9K/17.
+**Read:** the UK content cluster is winnable across the board (heads KD 9–19); content pages join AI/LLM pages in the first optimisation wave.
+**Next batches:** PPC/Google Ads + Technical SEO/Audit, then Industries + Locations + Tools. Then Phase 2 topical map.
