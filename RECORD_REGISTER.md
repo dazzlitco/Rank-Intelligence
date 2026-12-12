@@ -2220,3 +2220,10 @@ Maintained by: Muse, for the user
 - KEY LESSON: exact phrasing swings KD wildly ("seo company london" KD16 vs "seo company in london" KD50) — titles/H1s must use the low-KD phrasing.
 - Standouts: UK industries soft (b2b seo 1.0K/KD7, fintech 590/9); US doctor seo 1.3K/KD4, cannabis 1.3K/12; soft US city terms (Minneapolis KD6, Baltimore KD7, Indianapolis KD8); UK second-tier cities winnable (Leeds/Edinburgh/Bristol/Glasgow KD 14-16); tools pockets (local business schema generator 720/KD1, robots txt 880/KD0, hreflang 1.6K/KD0, llm visibility checker 260/KD0).
 - KEYWORD_PLAN.md now holds Batches 1-5. PHASE 1 COMPLETE. Next: Phase 2 topical map (primary/secondary target per page, cannibalisation + gap flags), Phase 3 blog calendar, Phase 4 optimisation waves. Next register number: R-431.
+
+### R-431 — 2026-12-12 — Phase 2 topical map complete (TOPICAL_MAP.md)
+- Every page family assigned primary + secondary targets from Batches 1-5 data: flagship/core, 57 services, 27 industries, 35 locations, 15 pricing, 23 tools, 60 case-study/index/clients support pages, 9 resources. Targets without a captured Semrush figure are marked validate — no volumes invented.
+- Rules set: one primary per page; low-KD phrasing in title/H1; intent match; UK as second market via sections (separate pages only for locations); hubs distribute, money pages receive.
+- 7 cannibalisation flags documented with separations (flagship trio, content pair, amazon pair, healthcare trio, e-commerce pair, local trio, AI pair).
+- New-page gaps ranked: white label (#1), UK locations (London first), Sydney/Singapore/Dubai-Abu Dhabi, WooCommerce SEO, GBP page, free-audit + schema tool pages, Canada cities.
+- Optimisation waves sequenced: Wave 1 = AI/LLM + content + e-commerce/shopify + local + PPC + audit + white-label build; blog (Phase 3) alongside. Next register number: R-432.

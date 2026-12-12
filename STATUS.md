@@ -429,3 +429,6 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 
 ## Latest — R-430 (2026-12-12) — Phase 1 keyword research COMPLETE
 - All 5 batches done across 9 countries at KD<20; KEYWORD_PLAN.md is the full data + assignments foundation. Phrasing lesson: low-KD wording must go in titles/H1s. Next: Phase 2 topical map for all 242 pages, then blog calendar, then optimisation waves (AI/LLM + content pages and the white-label build first). Next register number: R-431.
+
+## Latest — R-431 (2026-12-12) — Phase 2 topical map done
+- TOPICAL_MAP.md assigns primary/secondary keyword targets to all 242 pages, with 7 cannibalisation separations, ranked new-page gaps (white label first) and 4 optimisation waves. Next: Phase 3 blog content calendar, then Phase 4 Wave 1 optimisation. Next register number: R-432.
