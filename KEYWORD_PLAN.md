@@ -129,3 +129,18 @@ ai seo services (I), seo for google sites 2,900/KD13 (I), professional seo servi
 **Money terms → existing pages:** seo content writing service 1.3K/17 (CPC $16.83) + seo friendly content writing 1.0K/15 → /seo-content-writing-services/ (fast win — head itself is KD9) · blog writing service 1.3K/19 + seo blog writing services 1.3K/18 → /content-writing-services/ angle · b2b content marketing agencies 590/18 (CPC $36.67) + financial services content 590/15 → /content-marketing-services/ · AE content marketing services dubai 720/17 · IN content marketing services agency 1.9K/17.
 **Read:** the UK content cluster is winnable across the board (heads KD 9–19); content pages join AI/LLM pages in the first optimisation wave.
 **Next batches:** PPC/Google Ads + Technical SEO/Audit, then Industries + Locations + Tools. Then Phase 2 topical map.
+
+---
+
+# Batch 4 (2026-12-12) — PPC/Google Ads + Technical SEO/Audit clusters
+
+## Cluster E — PPC / Google Ads
+**UK PPC is wide open:** ppc agency UK 12.1K/**KD13** (CPC $32.40) · ppc services UK 3.6K/16 · ppc management agency 2.9K/12 · ecommerce ppc agency 2.4K/13 · Manchester 1.9K/19, Leeds/Nottingham 1.3K/18/10 (Edinburgh 8.1K/13 looks like a data quirk — verify before targeting). AU: ppc services 1.6K/11, google ads management services 1.6K/KD6, Sydney 1.6K/17. CA ppc agency 1.3K/18. AE ppc agency dubai 320/10. IN ppc agency chennai 2.4K/10.
+**US money terms → /pay-per-click-ppc-services/:** ppc marketing agency 3.6K/19 (CPC $33) · ppc ad agency 1.9K/18 (CPC $95) · amazon ppc agency 1.3K/14 · saas ppc agency 1.3K/10 · google ppc agency 1.0K/7 · ppc services near me 1.0K/14 (T) · law firm ppc 590/16–19 (CPC $68–90) · hvac/healthcare/dentist ppc variants. **White label again:** white label ppc agency 1.0K/KD7 + white label ppc services 720/14 — the white-label page now has proven demand across SEO, local SEO, PPC and audit.
+**Read:** PPC joins the first optimisation wave via the UK angle; a UK PPC landing page (or UK-targeted section) is a strong candidate.
+
+## Cluster F — Technical SEO / Audit
+**Heads:** US hard (technical seo services 6.6K/32, seo audit services 4.4K/29, website seo audit KD79, technical seo audit KD77) — but UK soft: seo audit services UK 2.9K/KD18, technical seo audit service UK 1.6K/18, website seo audit services UK 1.0K/15.
+**Money terms → /seo-audit/ + /technical-seo-services/:** professional seo audit services 720/12 · ecommerce seo audit services 590/19 · white label seo audit services 140/9 (CPC $22) · b2b seo audit 140/9.
+**Lead magnets:** free website seo audit 2.4K/**KD3** → free-audit offer/tool angle (we have working tools; an audit-checker page could capture this) · seo technical audit checklist 1.6K/13 → blog + downloadable-style article · how to do a seo technical audit 110/11.
+**Next batches:** Industries (27 pages) + Locations (remaining US cities + UK/AE/SG/CA/AU candidates) + Tools. Then Phase 2 topical map.
