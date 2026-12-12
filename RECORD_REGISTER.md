@@ -2233,3 +2233,9 @@ Maintained by: Muse, for the user
 - Cluster backlog (AI/GEO, local/GBP, e-commerce, technical/audit, content, PPC, industry guides, tools comparisons) + 3 pillars + whitepapers as top-of-funnel hubs.
 - Article spec: 1,500-2,500 words, original, FAQ block, internal links up/across, author "Rank Intelligence Team" (no invented person), 2/week cadence alongside optimisation Wave 1. Publishing mechanics defined (pages_blog3.py builder, blog index rebuild, sitemap +1 per article).
 - Next: Phase 4 Wave 1 optimisation + white-label page build + first blog articles. Next register number: R-433.
+
+### R-433 — 2026-12-12 — Phase 4 Wave 1 started: /ai-seo-services/ optimised (competitor data on the go)
+- Working rule (user): competitor data pulled per page during optimisation, not as a separate phase.
+- Competitor SERP check (Semrush, US): "ai seo services" 5.4K/KD7 — top 10 is weak (position 3 page AS 3 with 1 ref domain; position 8 AS 0, zero backlinks; niche pages and a Reddit thread rank). Titles lead with exact-match "AI SEO Services". PAA: What is AI SEO services? / How much do AI SEO services cost? / Can AI do SEO for my website? "llm seo agency" 590/KD16 — only 142 results, #1 AS 0, Reddit #2: extremely winnable (next page).
+- Optimisation at source (batch3_services.py + build_ai3): title "AI SEO Services: Get Cited in AI Search", H1 carries primary keyword, lede/intro weave ai seo services (2 -> 11 mentions) + ai search optimization + generative engine optimization (GEO), internal link to /tools/ai-visibility-checker/, 3 PAA FAQs added (cost answer honest — scoped after audit, no invented price), section headings keyword-aligned. Verified: 1 H1, no stray CSS, FAQ schema auto-extends.
+- Next Wave 1: /llm-seo-services/, then content trio, e-commerce/shopify, local, PPC, audit, white-label build, first blog articles. Next register number: R-434.

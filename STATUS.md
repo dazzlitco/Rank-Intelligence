@@ -435,3 +435,6 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 
 ## Latest — R-432 (2026-12-12) — Phase 3 blog plan done
 - BLOG_PLAN.md: Wave 1 of 12 articles (AI/GEO-led), cluster backlog, pillars, article spec and publishing mechanics. All targets carry real Semrush volume/KD. Next: Phase 4 Wave 1 — optimise AI/LLM + content + e-commerce/shopify + local + PPC + audit pages, build the white-label page, publish first articles. Next register number: R-433.
+
+## Latest — R-433 (2026-12-12) — Wave 1 optimisation started
+- /ai-seo-services/ optimised onto "ai seo services" (5.4K/KD7) with competitor SERP data pulled on the go (top 10 is weak — AS 0-3 pages rank). Competitor-per-page is the standing method. Next: /llm-seo-services/ (590/KD16, 142 results), then the rest of Wave 1. Next register number: R-434.
