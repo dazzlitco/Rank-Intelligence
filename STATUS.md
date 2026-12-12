@@ -438,3 +438,6 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 
 ## Latest — R-433 (2026-12-12) — Wave 1 optimisation started
 - /ai-seo-services/ optimised onto "ai seo services" (5.4K/KD7) with competitor SERP data pulled on the go (top 10 is weak — AS 0-3 pages rank). Competitor-per-page is the standing method. Next: /llm-seo-services/ (590/KD16, 142 results), then the rest of Wave 1. Next register number: R-434.
+
+## Latest — R-434 (2026-12-12) — pages.dev noindexed
+- rankintelligence.pages.dev (incl. previews) now serves X-Robots-Tag: noindex, nofollow + disallow-all robots.txt via functions/_middleware.js; rankintelligence.net untouched and the only indexable host. Wave 1 optimisation continues next with /llm-seo-services/. Next register number: R-435.
