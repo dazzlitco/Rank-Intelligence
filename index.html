@@ -464,6 +464,12 @@ nav.main .megacol a:hover .mi{opacity:1;color:#00A651;transform:translateX(2px)}
 .mf-bars rect:nth-child(2){animation-delay:.25s}.mf-bars rect:nth-child(3){animation-delay:.5s}.mf-bars rect:nth-child(4){animation-delay:.75s}
 @keyframes mfGrow{0%,100%{transform:scaleY(.72)}50%{transform:scaleY(1)}}
 @media (prefers-reduced-motion: reduce){.mfanim *{animation:none!important}}
+
+/* R-439 responsive safety */
+@media(max-width:640px){header.site .bookcall{display:none}.herofaces p{white-space:normal}.herofaces{flex-wrap:wrap}}
+@media(max-width:480px){.wrap{padding-left:16px;padding-right:16px}header.site .wrap{padding-left:16px;padding-right:16px}}
+.hero .cols>*,.leadgrid>*{min-width:0}
+img,video,iframe{max-width:100%}
 </style><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-67YLB2BBTT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-67YLB2BBTT');</script>
