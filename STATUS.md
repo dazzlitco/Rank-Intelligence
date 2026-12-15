@@ -444,3 +444,6 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 
 ## Latest — R-435 (2026-12-15) — Wave 1 page 2 done
 - /llm-seo-services/ optimised onto "llm seo agency" (590/KD16; SERP has 142 results, #1 zero backlinks). Wave 1 next: content trio, then e-commerce/shopify/local/PPC/audit, white-label build, blog articles. Next register number: R-436.
+
+## Latest — R-436 (2026-12-15) — Wave 1 content set done
+- 4 content pages optimised onto their primaries (seo content writing services 2.9K/KD9; content marketing services UK 4.4K/KD14; content marketing agency SG 3.6K/KD14; blog writing services UK 880/KD10), competitor SERPs all weak (AS 0-9), PAA FAQs added. Wave 1 next: e-commerce-seo + shopify-seo-services. Next register number: R-437.
