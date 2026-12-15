@@ -461,6 +461,21 @@ nav.main .megacol a:hover .mi{opacity:1;color:#00A651;transform:translateX(2px)}
 @keyframes mfGrow{0%,100%{transform:scaleY(.72)}50%{transform:scaleY(1)}}
 @media (prefers-reduced-motion: reduce){.mfanim *{animation:none!important}}
 
+
+/* R-439 responsive safety: phone/tablet side-deformation fixes */
+@media(max-width:640px){
+  header.site .bookcall{display:none}
+  .herofaces p{white-space:normal}
+  .herofaces{flex-wrap:wrap}
+  .abai{padding:20px}
+  .floatchip{right:8px}
+}
+@media(max-width:480px){
+  .wrap{padding-left:16px;padding-right:16px}
+  header.site .wrap{padding-left:16px;padding-right:16px}
+}
+.hero .cols>*,.svchero-grid>*,.leadgrid>*,.cmgrid>*{min-width:0}
+img,video,iframe{max-width:100%}
 </style>
 
 <style>
