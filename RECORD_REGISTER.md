@@ -2244,3 +2244,8 @@ Maintained by: Muse, for the user
 - User directive (same pattern as NameLama/ByteCommons): the pages.dev host must not be indexed; only the root domain rankintelligence.net.
 - Implementation: functions/_middleware.js — host-based. Every *.pages.dev response (production alias + preview deployments) carries X-Robots-Tag: noindex, nofollow; robots.txt on that host returns Disallow: / for all crawlers. rankintelligence.net is completely untouched (no header, normal robots.txt with sitemap). Canonicals already pointed to rankintelligence.net on all 242 pages. Lead API + og-image functions pass through middleware unaffected (verified).
 - Next register number: R-435.
+
+### R-435 — 2026-12-15 — Wave 1 page 2: /llm-seo-services/ optimised onto "llm seo agency"
+- Competitor data (Semrush US, pulled 2026-12-12 on the go): "llm seo agency" 590/KD16, only 142 SERP results, #1 page AS 0 with zero backlinks, Reddit #2, LinkedIn Pulse #7 — extremely winnable.
+- Optimisation at source (batch3_services.py + build_llm3): title "LLM SEO Agency: Get Recommended by AI", H1 carries primary, lede/intro weave llm seo agency (0 -> 9 mentions) + llm optimization (0 -> 3) + large language models spelled out, in-text link to /ai-seo-services/, 2 new FAQs (what an LLM SEO agency does; cost — honest scoped-after-audit, no invented price), headings keyword-aligned. Verified: 1 H1, no stray CSS.
+- Wave 1 remaining: content trio (seo-content-writing, content-marketing pair), e-commerce-seo, shopify-seo, local-seo, PPC, seo-audit, white-label page build, blog Wave 1 articles. Next register number: R-436.

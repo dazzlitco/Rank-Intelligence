@@ -441,3 +441,6 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 
 ## Latest — R-434 (2026-12-12) — pages.dev noindexed
 - rankintelligence.pages.dev (incl. previews) now serves X-Robots-Tag: noindex, nofollow + disallow-all robots.txt via functions/_middleware.js; rankintelligence.net untouched and the only indexable host. Wave 1 optimisation continues next with /llm-seo-services/. Next register number: R-435.
+
+## Latest — R-435 (2026-12-15) — Wave 1 page 2 done
+- /llm-seo-services/ optimised onto "llm seo agency" (590/KD16; SERP has 142 results, #1 zero backlinks). Wave 1 next: content trio, then e-commerce/shopify/local/PPC/audit, white-label build, blog articles. Next register number: R-436.
