@@ -453,3 +453,9 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 
 ## Latest — R-438 (2026-12-15) — White-label page live, site at 243 URLs
 - /white-label-seo-services/ built + live (3.6K/KD19 target). Remaining Wave 1: blog 12 articles; responsive/technical QA. Next register number: R-439.
+
+## Latest — R-439 (2026-12-15) — Responsive deformation fixed
+- Header pill overflow + hero nowrap + grid min-content fixed at source; mass rebuild; headless-Chromium sweep (20 page types x 320-1024px) clean. Blog Wave 1 publishing next. Next register number: R-440.
+
+## Latest — R-440 (2026-12-15) — Blog Wave 1 live, site at 255 URLs
+- 12 articles published with Article+FAQ schema; blog index rebuilt; sitemap 255. Wave 1 COMPLETE. Wave 2 (flagship trio, professional/consultants, amazon pair, technical, small-business, enterprise, international, saas, wordpress + London page) awaits user word. Next register number: R-441.
