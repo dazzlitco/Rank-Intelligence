@@ -2281,3 +2281,8 @@ Maintained by: Muse, for the user
 - Form recipients changed per owner: hello@rankintelligence.net + anjamjaved1@yahoo.com (personal), contact@ removed. Test submission confirmed received in BOTH mailboxes by owner.
 - Sheet renamed by owner to "Website Lead Intelligence" with tabs: Dazzlit Platform, Rank Intelligence, Dazzle Commerce, Rankindle, PConix, SiteLocal, Next (future prospects). Apps Script v4 routes by website_tab field (auto-creates tab+headers); owner pasted + redeployed. RI lead.js sends website_tab "Rank Intelligence" — verified live: TEST 2 row landed in Rank Intelligence tab.
 - Next: wire other sites' forms one by one with their exact tab names. Next register number: R-442.
+
+### R-442 — 2026-12-16 — Wave 2 started: flagship + professional + consultants
+- Competitor SERPs (Semrush via T4Toolz, 2026-12-16): seo agency US 60.5K/KD28 (listicles/localised, page AS mostly <20; PAA cost/is SEO dead); best seo company US 9.9K/KD20 (weak pages, AS 0-22); professional seo services UK 2.9K/KD12 (#1 is AS-0 exact-match domain, most page AS 0); seo consulting services CA 590/KD14 (small consultants + directories; PAA what does consultant do/charge).
+- Optimised: /seo-agency/ title+lede+cost/AI FAQs (kw 3->6); /seo-company/ best-seo-company title/lede + choose/near-me FAQs (0->3); /professional-seo-services/ UK title/lede (4->5); /seo-consultants/ seo-consulting-services title/H1/lede + PAA FAQs (0->2).
+- Wave 2 remaining: seo-search-engine-optimization, amazon pair, technical, small-business, enterprise, international, saas, wordpress, London page build. Next register number: R-443.
