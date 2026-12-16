@@ -1,5 +1,9 @@
 # STATUS — Rank Intelligence Homepage Clone & Design System
 
+## Latest — R-445 (2026-12-16): Wave 2 optimisation COMPLETE
+13 pages optimised with per-page Semrush competitor checks (flagship trio, professional, consultants, Amazon pair, technical, small-business, enterprise, international, SaaS, WordPress) + new /location/uk-london-seo/ built. Sitemap 256 URLs, all live-verified. Wave 1 complete 2026-12-15 (R-433–R-440, incl. 12 blog articles, responsive/technical QA). Lead flow: enquiries to hello@rankintelligence.net + anjamjaved1@yahoo.com, mirrored to "Website Lead Intelligence" Sheet tab "Rank Intelligence" (R-441). Wave 3 (industries/locations/tools) starts only on user word. Full history in RECORD_REGISTER.md (next number R-446).
+
+
 Last updated: 2026-11-21 (after Register entry R-138)
 Full history: see `RECORD_REGISTER.md` in this folder. This file is the current state only — it is rewritten after each build step, and the Register is appended at the same time.
 
