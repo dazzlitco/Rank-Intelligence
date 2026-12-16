@@ -2276,3 +2276,8 @@ Maintained by: Muse, for the user
 - Articles (1,508-1,632 words each, original, no invented stats/prices/people, internal links verified): what-is-ai-seo (720/18), geo-best-practices-financial-services (2.4K/9), best-ai-seo-tools (1.9K/4), optimise-website-for-chatgpt-perplexity (1.3K/11), google-business-profile-optimisation-checklist (210/7), best-local-seo-tools (1.6K/13), which-ecommerce-platform-is-best-for-seo (720/25), ecommerce-seo-guide (590/7), seo-technical-audit-checklist (1.6K/13), geo-for-law-firms (1.3K/17), adapt-seo-budget-for-ai-search (320/13), seo-for-google-sites (2.9K/13).
 - /blog/ index rebuilt with "From the blog" article grid above topic grids + A-Z index. Sitemap 243 -> 255 URLs. Responsive QA clean at 320-1024px.
 - Wave 1 complete: 11 service pages optimised (R-433-R-437), white-label page built (R-438), responsive/technical QA (R-439), blog 12 (R-440). Next: Wave 2 on user word. Next register number: R-441.
+
+### R-441 — 2026-12-16 — Lead recipients + multi-site sheet tabs
+- Form recipients changed per owner: hello@rankintelligence.net + anjamjaved1@yahoo.com (personal), contact@ removed. Test submission confirmed received in BOTH mailboxes by owner.
+- Sheet renamed by owner to "Website Lead Intelligence" with tabs: Dazzlit Platform, Rank Intelligence, Dazzle Commerce, Rankindle, PConix, SiteLocal, Next (future prospects). Apps Script v4 routes by website_tab field (auto-creates tab+headers); owner pasted + redeployed. RI lead.js sends website_tab "Rank Intelligence" — verified live: TEST 2 row landed in Rank Intelligence tab.
+- Next: wire other sites' forms one by one with their exact tab names. Next register number: R-442.

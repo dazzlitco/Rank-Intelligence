@@ -459,3 +459,6 @@ Built one at a time on the user's direction (2026-12-01), each from a visual inv
 
 ## Latest — R-440 (2026-12-15) — Blog Wave 1 live, site at 255 URLs
 - 12 articles published with Article+FAQ schema; blog index rebuilt; sitemap 255. Wave 1 COMPLETE. Wave 2 (flagship trio, professional/consultants, amazon pair, technical, small-business, enterprise, international, saas, wordpress + London page) awaits user word. Next register number: R-441.
+
+## Latest — R-441 (2026-12-16) — Lead flow upgraded
+- Recipients hello@ + owner Yahoo (contact@ removed), both confirmed. Sheet "Website Lead Intelligence", tab routing verified. Other sites to wire next. Next register number: R-442.
