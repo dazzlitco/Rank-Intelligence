@@ -66,7 +66,8 @@ export async function onRequestPost(context) {
         managed: clean(data.managed, 120),
         services,
         page: clean(data.page, 300),
-        source: 'website-lead-form'
+        source: 'website-lead-form',
+        website_tab: 'Rank Intelligence'
       };
       context.waitUntil(fetch(env.APPS_SCRIPT_URL, {
         method: 'POST',
