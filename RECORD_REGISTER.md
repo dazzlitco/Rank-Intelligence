@@ -2286,3 +2286,8 @@ Maintained by: Muse, for the user
 - Competitor SERPs (Semrush via T4Toolz, 2026-12-16): seo agency US 60.5K/KD28 (listicles/localised, page AS mostly <20; PAA cost/is SEO dead); best seo company US 9.9K/KD20 (weak pages, AS 0-22); professional seo services UK 2.9K/KD12 (#1 is AS-0 exact-match domain, most page AS 0); seo consulting services CA 590/KD14 (small consultants + directories; PAA what does consultant do/charge).
 - Optimised: /seo-agency/ title+lede+cost/AI FAQs (kw 3->6); /seo-company/ best-seo-company title/lede + choose/near-me FAQs (0->3); /professional-seo-services/ UK title/lede (4->5); /seo-consultants/ seo-consulting-services title/H1/lede + PAA FAQs (0->2).
 - Wave 2 remaining: seo-search-engine-optimization, amazon pair, technical, small-business, enterprise, international, saas, wordpress, London page build. Next register number: R-443.
+
+### R-443 — 2026-12-16 — Wave 2 batch 2: amazon, technical, small-business, international
+- Competitor SERPs: amazon seo services US 1.9K/KD10 (Reddit #4, page AS 0-7; PAA cost/worth it); technical seo services UK 3.6K/KD22 (exact-match titles, page AS 0-24; PAA what/cost); local seo services for small business US now 1.9K/KD48 (plan said 2.9K/14 — figures moved; big-brand SERP, page AS all 0); international seo agency UK 2.4K/KD15 (Reddit #3, weak pages).
+- Optimised titles/H1s/ledes + PAA FAQs on all four; keyword mentions up (amazon 1->3, technical 2->7, small-business 0->2, international 0->2).
+- Remaining Wave 2: seo-search-engine-optimization, seo-services-amazon, enterprise, saas, wordpress, London build. Next register number: R-444.
