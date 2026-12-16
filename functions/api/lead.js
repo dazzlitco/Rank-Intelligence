@@ -1,5 +1,5 @@
 // Rank Intelligence — enquiry form endpoint (Cloudflare Pages Function)
-// Sends each validated enquiry to contact@rankintelligence.net via Resend.
+// Sends each validated enquiry to hello@rankintelligence.net + owner personal mailbox via Resend.
 // Requires the RESEND_API_KEY environment variable (Pages project settings).
 // Optional: APPS_SCRIPT_URL mirrors each enquiry into a Google Sheet.
 // Until it is set, returns 503 so the form shows an honest fallback
@@ -46,7 +46,7 @@ export async function onRequestPost(context) {
       },
       body: JSON.stringify({
         from: 'Rank Intelligence Website <enquiries@rankintelligence.net>',
-        to: ['contact@rankintelligence.net'],
+        to: ['hello@rankintelligence.net', 'anjamjaved1@yahoo.com'],
         reply_to: email,
         subject: 'New enquiry — ' + name + ' — ' + url,
         text
