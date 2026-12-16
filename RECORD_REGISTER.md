@@ -2291,3 +2291,9 @@ Maintained by: Muse, for the user
 - Competitor SERPs: amazon seo services US 1.9K/KD10 (Reddit #4, page AS 0-7; PAA cost/worth it); technical seo services UK 3.6K/KD22 (exact-match titles, page AS 0-24; PAA what/cost); local seo services for small business US now 1.9K/KD48 (plan said 2.9K/14 — figures moved; big-brand SERP, page AS all 0); international seo agency UK 2.4K/KD15 (Reddit #3, weak pages).
 - Optimised titles/H1s/ledes + PAA FAQs on all four; keyword mentions up (amazon 1->3, technical 2->7, small-business 0->2, international 0->2).
 - Remaining Wave 2: seo-search-engine-optimization, seo-services-amazon, enterprise, saas, wordpress, London build. Next register number: R-444.
+
+### R-444 — 2026-12-16 — Wave 2 batch 3: enterprise, saas, wordpress + London page built
+- Competitor SERPs: enterprise seo agency AU 1.6K/KD11 (Reddit #10, page AS 0-6); saas seo agency US 2.9K/KD27 (exact-match titles, page AS 0-27); wordpress seo services US 2.9K/KD20 validated (plugin brands + agencies, page AS all 0); seo company london UK 5.4K/KD16 (listicles, #1 AS 15, Facebook #3; PAA how to find good company).
+- Optimised enterprise/saas/wordpress titles/H1s/ledes onto agency/services phrases.
+- NEW /location/uk-london-seo/ built (3,930 words, honest no-London-office FAQ, PAA-led FAQs, generated hero/growth images). Sitemap 255->256.
+- Remaining Wave 2: seo-search-engine-optimization, seo-services-amazon. Next register number: R-445.
