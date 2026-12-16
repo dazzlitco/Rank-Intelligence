@@ -2297,3 +2297,8 @@ Maintained by: Muse, for the user
 - Optimised enterprise/saas/wordpress titles/H1s/ledes onto agency/services phrases.
 - NEW /location/uk-london-seo/ built (3,930 words, honest no-London-office FAQ, PAA-led FAQs, generated hero/growth images). Sitemap 255->256.
 - Remaining Wave 2: seo-search-engine-optimization, seo-services-amazon. Next register number: R-445.
+
+### R-445 — 2026-12-16 — Wave 2 complete: flagship services page + Amazon brands page
+- Competitor SERPs: seo services US 49.5K/KD52 (listicles/localised, page AS 0-8; PAA cost/what/include); seo services amazon US 320/KD11 (Reddit #4, LinkedIn #8, weak pages).
+- /seo-search-engine-optimization/ title/desc sharpened (kw already x13); /seo-services-amazon/ H1/lede onto phrase.
+- WAVE 2 COMPLETE: 13 pages optimised + London page built (sitemap 256). London deploy lagging at record time — file confirmed in repo, live check pending. Next register number: R-446. Wave 3 (industries/locations/tools) only on user word.
