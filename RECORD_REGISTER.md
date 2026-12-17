@@ -2318,3 +2318,8 @@ Maintained by: Muse, for the user
 - Session expired mid-batch; user re-signed in. Data: seo for car dealerships 1.9K/KD13 (Reddit #2); seo for plumbers 2.9K/KD20; seo for hotels 1.9K/KD13; seo for gyms 1.3K/KD21 (LinkedIn #4); insurance seo 1.0K/KD25 (Reddit #1).
 - Optimised automotive, plumbing, travel, fitness, insurance.
 - Next batch: restaurant, pest-control, gaming, roofing, educational. Next register number: R-449.
+
+### R-449 — 2026-12-16 — Wave 3 batch 4 (5 industries)
+- Data: seo for restaurants 1.6K/KD27 (Reddit #1); pest control seo 1.6K/KD30 (TikTok #2, X #6); gaming seo 170/KD16; roofing seo 4.4K/KD37; education seo 720/KD51 (long-term).
+- Optimised restaurant, pest-control, gaming, roofing, educational.
+- Remaining industries: fashion, b2c, delivery, fmcg, ott + hub. Then locations soft-KD + tools pockets. Next register number: R-450.
