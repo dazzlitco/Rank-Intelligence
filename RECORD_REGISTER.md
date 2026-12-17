@@ -2349,3 +2349,6 @@ Maintained by: Muse, for the user
 
 ### R-455 — 2026-12-16 — Wave 3 remainder locations batch 1 (5 pages)
 - User: start Wave 3 remainder. Validated "seo company in X" US: tampa 590/KD17, arlington 170/KD15, atlanta 590/KD38, austin 590/KD8, boston 390/KD30. Titles/H1s aligned. Next register number: R-456.
+
+### R-456 — 2026-12-16 — Wave 3 remainder locations batch 2 (5 pages)
+- Validated: charlotte 880/KD24, chicago 880/KD36, cincinnati 260/KD29, cleveland 480/KD21, dallas 880/KD33. Semrush server hiccup mid-pull (one rotation used, some snapshot titles not captured; volume/KD complete). Titles/H1s aligned. Next: R-457.
