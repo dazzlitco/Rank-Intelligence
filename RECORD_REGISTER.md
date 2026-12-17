@@ -2358,3 +2358,6 @@ Maintained by: Muse, for the user
 
 ### R-458 — 2026-12-16 — Wave 3 remainder locations batch 4 (5 pages)
 - Validated: louisville 40/KD12, miami 590/KD26, new york 1.3K/KD47, orlando 720/KD24, philadelphia 880/KD27. Titles/H1s aligned (Orlando keeps real-office content). Next: R-459.
+
+### R-459 — 2026-12-16 — Wave 3 remainder locations batch 5 (5 pages)
+- Validated: phoenix 590/KD44, portland 390/KD21, san antonio 390/KD24, san diego 480/KD30, seattle 590/KD29. Titles/H1s aligned. All 30 city pages + London done. Next: R-460 (USA hubs + tools hub).
