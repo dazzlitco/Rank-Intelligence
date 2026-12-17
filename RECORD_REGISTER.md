@@ -2338,3 +2338,6 @@ Maintained by: Muse, for the user
 - OTT expanded forms (streaming seo, seo for streaming services) = 0 — no measurable head demand; page kept as-is.
 - BFSI expanded: seo for financial services 2.4K/KD30 CPC $19.94, financial services seo 1.9K/KD26, banking seo 1.6K/KD28 — all larger than fintech seo 1.3K/KD13. BFSI page re-aligned: primary "seo for financial services", fintech retained in H1.
 - Next: tools pockets batch. Next register number: R-453.
+
+### R-453 — 2026-12-16 — Keyword data interpretation (user correction)
+- User: when Semrush shows 0 / "nothing found", it means the tool has no data at present — NOT that search demand is absolutely zero. Apply everywhere: report as "no Semrush data", never "no demand". Affects R-450/R-452 wording (delivery/FMCG/OTT expanded forms).
