@@ -2308,3 +2308,8 @@ Maintained by: Muse, for the user
 - Competitor data (figures moved from plan): seo services for dentists US 1.3K/KD34 CPC $32; seo services for law firms 1.0K/KD33 CPC $51.78; healthcare seo services 2.9K/KD28; medical seo 2.9K/KD31; real estate seo 2.4K/KD18 (Yelp #3, ZipRecruiter #7). SERPs listicle-heavy, page AS mostly low.
 - Optimised titles/H1s/ledes/descriptions on dentist, law-firm, healthcare, doctor (medical seo), real-estate. Keyword mentions 0->2 on four, real estate 9->11.
 - Next batch: ecommerce industry, B2B, BFSI/fintech, cannabis, contractor. Next register number: R-447.
+
+### R-447 — 2026-12-16 — Wave 3 batch 2 (5 industries)
+- Competitor data: seo services for ecommerce US 2.4K/KD31 (Reddit #2); b2b seo agency UK 2.9K/KD19 CPC $32.89 (page AS 0-14); fintech seo US 1.3K/KD13 (Reddit #7); cannabis seo 1.3K/KD12; contractor seo 2.9K/KD19.
+- Optimised ecommerce, b2b (agency angle), bfsi (fintech seo), cannabis, contractor titles/H1s/ledes.
+- Next batch: automotive, plumbing, travel, fitness, insurance. Next register number: R-448.
