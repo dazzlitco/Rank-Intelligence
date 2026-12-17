@@ -2341,3 +2341,8 @@ Maintained by: Muse, for the user
 
 ### R-453 — 2026-12-16 — Keyword data interpretation (user correction)
 - User: when Semrush shows 0 / "nothing found", it means the tool has no data at present — NOT that search demand is absolutely zero. Apply everywhere: report as "no Semrush data", never "no demand". Affects R-450/R-452 wording (delivery/FMCG/OTT expanded forms).
+
+### R-454 — 2026-12-16 — Three new tools built (user approved)
+- Validated demand: hreflang generator 1.6K/KD0, robots txt generator 880/KD0, local business schema generator 720/KD1; llm visibility checker 260/KD0 (existing page retitled R-453); roas calculator 1.3K/KD20 already exact.
+- Built working client-side tools: /tools/local-business-schema-generator/, /tools/robots-txt-generator/, /tools/hreflang-generator/ (live output, copy buttons, guidance, FAQs). Added to TOOLS_META (tools index + related grids), sitemap 256->259. JS node --check clean.
+- Wave 3 status: industries 25 + locations 5 + tools done. Remaining Wave 3: Tampa + remaining locations, tools hub sections. Next register number: R-455.
