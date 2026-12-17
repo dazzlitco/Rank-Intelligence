@@ -2355,3 +2355,6 @@ Maintained by: Muse, for the user
 
 ### R-457 — 2026-12-16 — Wave 3 remainder locations batch 3 (5 pages)
 - Validated: denver 880/KD40, houston 1.3K/KD32, jacksonville 590/KD40, las vegas 480/KD16, los angeles 1.0K/KD42. Titles/H1s aligned. Next: R-458.
+
+### R-458 — 2026-12-16 — Wave 3 remainder locations batch 4 (5 pages)
+- Validated: louisville 40/KD12, miami 590/KD26, new york 1.3K/KD47, orlando 720/KD24, philadelphia 880/KD27. Titles/H1s aligned (Orlando keeps real-office content). Next: R-459.
