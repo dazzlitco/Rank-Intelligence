@@ -2327,3 +2327,8 @@ Maintained by: Muse, for the user
 ### R-450 — 2026-12-16 — Wave 3 batch 5 (last industries)
 - Validation: fashion seo 260/KD34; b2c seo 1.0K/KD24 (LinkedIn #1, TikTok #2); seo for delivery services 20/mo, fmcg seo 10/mo, ott seo 10/mo — negligible head demand, light title alignment only, pages kept for topical completeness/internal linking.
 - Industries complete (25 pages). Next: locations soft-KD batch + tools pockets. Next register number: R-451.
+
+### R-451 — 2026-12-16 — Wave 3 locations batch (5 soft-KD cities)
+- Validated: seo company in minneapolis 320/KD6, baltimore 480/KD7, indianapolis 480/KD8, new orleans 480/KD11, virginia 390/KD14. SERPs listicles/exact-match locals, page AS mostly 0.
+- Titles/H1s aligned to "SEO Company in <City>" on all five.
+- User correction: FMCG/OTT/BFSI are abbreviations — expanded-term keyword checks queued (fast moving consumer goods, streaming, financial services). Next register number: R-452.
