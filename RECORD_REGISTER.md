@@ -2332,3 +2332,9 @@ Maintained by: Muse, for the user
 - Validated: seo company in minneapolis 320/KD6, baltimore 480/KD7, indianapolis 480/KD8, new orleans 480/KD11, virginia 390/KD14. SERPs listicles/exact-match locals, page AS mostly 0.
 - Titles/H1s aligned to "SEO Company in <City>" on all five.
 - User correction: FMCG/OTT/BFSI are abbreviations — expanded-term keyword checks queued (fast moving consumer goods, streaming, financial services). Next register number: R-452.
+
+### R-452 — 2026-12-16 — Abbreviation expansion checks (user correction)
+- FMCG expanded forms = 0 volume; "cpg seo" 110/KD8 (Reddit #1) — FMCG page re-aligned to FMCG & CPG SEO.
+- OTT expanded forms (streaming seo, seo for streaming services) = 0 — no measurable head demand; page kept as-is.
+- BFSI expanded: seo for financial services 2.4K/KD30 CPC $19.94, financial services seo 1.9K/KD26, banking seo 1.6K/KD28 — all larger than fintech seo 1.3K/KD13. BFSI page re-aligned: primary "seo for financial services", fintech retained in H1.
+- Next: tools pockets batch. Next register number: R-453.
