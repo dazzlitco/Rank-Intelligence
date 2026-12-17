@@ -2352,3 +2352,6 @@ Maintained by: Muse, for the user
 
 ### R-456 — 2026-12-16 — Wave 3 remainder locations batch 2 (5 pages)
 - Validated: charlotte 880/KD24, chicago 880/KD36, cincinnati 260/KD29, cleveland 480/KD21, dallas 880/KD33. Semrush server hiccup mid-pull (one rotation used, some snapshot titles not captured; volume/KD complete). Titles/H1s aligned. Next: R-457.
+
+### R-457 — 2026-12-16 — Wave 3 remainder locations batch 3 (5 pages)
+- Validated: denver 880/KD40, houston 1.3K/KD32, jacksonville 590/KD40, las vegas 480/KD16, los angeles 1.0K/KD42. Titles/H1s aligned. Next: R-458.
