@@ -2390,3 +2390,6 @@ Maintained by: Muse, for the user
 
 ### R-468 — 2026-12-18 — Wave 4 pricing pattern pass complete
 - Validated US: seo pricing 8.1K/KD50, local seo pricing 2.4K/KD31, seo audit pricing 480/KD18, ecommerce seo pricing 390/KD14, amazon seo pricing 110/KD2, enterprise seo pricing 320/KD31, app store optimization pricing 90/KD28, conversion rate optimization pricing 140/KD27, content writing pricing 40/KD14; youtube seo/marketing pricing = no data in Semrush at present. All pricing titles/H1s already exact-match pattern — no edits needed. Next: R-469 (case-study link pass).
+
+### R-469 — 2026-12-18 — Wave 4 case-study internal-link pass
+- Audit: 18 case pages linked only to case indexes/related cases, no money-page contextual links. Added "Services behind this result" block per case mapping documented service (+industry where relevant) to service/industry pages. All 18 rebuilt. Next: R-470 (new locations).
