@@ -1,3 +1,6 @@
+## Latest — R-472 (2026-12-18): WAVE 4 COMPLETE
+Services all optimised (R-461–R-467), pricing pattern (R-468), case-study internal-link pass (R-469), new locations UK 5 (R-470) + Sydney/Singapore/Dubai/Abu Dhabi/Toronto (R-471) + Calgary/Vancouver and new service pages /woocommerce-seo-services/ + /google-business-profile-optimization-services/ (R-472). Sitemap 273 URLs. Wave 1–3 complete earlier. Remaining: blog backlog (~35 topics) on user word. Lead flows: RI + Dazzle Commerce verified; five sites code-wired, awaiting user env vars + frontend decision.
+
 ## Latest — R-460 (2026-12-16): WAVE 3 COMPLETE
 Industries 25 optimised (R-446–R-452 incl. BFSI/FMCG abbreviation re-alignment), locations 30 cities + London + 2 USA hubs (R-451, R-455–R-460), tools pockets + 3 new generator tools live (hreflang, robots.txt, local business schema; sitemap 259) + tools-hub guide sections. Wave 1 + Wave 2 complete earlier. Remaining: Wave 4 (remaining services validate-first, pricing pattern, case-study link pass, new locations Leeds/Edinburgh/Bristol/Glasgow/Sydney/Singapore/Dubai/Abu Dhabi/Canada) and blog backlog — both on user word. Lead flows: RI + Dazzle Commerce verified; five sites code-wired, awaiting user env vars + frontend decision.
 
