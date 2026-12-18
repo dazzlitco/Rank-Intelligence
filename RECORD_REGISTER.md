@@ -2397,3 +2397,7 @@ Maintained by: Muse, for the user
 ### R-470 — 2026-12-18 — Wave 4 new UK location pages (5 built)
 - Validated Semrush UK 2026-12-18: seo company leeds 1.3K/KD25, edinburgh 880/KD26, bristol 880/KD16, glasgow 1.0K/KD19, manchester 1.9K/KD41.
 - Built /location/uk-leeds-seo/, uk-edinburgh-seo, uk-bristol-seo, uk-glasgow-seo, uk-manchester-seo mirroring London structure (data-driven _uk_city3 in pages_locations3.py), original city copy, honest no-local-office FAQ (Orlando + Islamabad), cost FAQ scoped/no invented prices. Generated hero images all 5 + growth Leeds/Edinburgh; Bristol/Glasgow/Manchester growth sections reuse generic skyline images with honest generic alt text. Sitemap 259->264. Next: R-471.
+
+### R-471 — 2026-12-18 — Wave 4 new international location pages (5 built)
+- Validated Semrush own databases 2026-12-18: seo company sydney AU 2.9K/KD39, seo company singapore SG 1.3K/KD39, seo company dubai AE 5.4K/KD50, seo agency abu dhabi AE 320/KD17 (agency phrasing used), seo company toronto CA 2.9K/KD20.
+- Built /location/au-sydney-seo/, sg-singapore-seo, ae-dubai-seo, ae-abu-dhabi-seo, ca-toronto-seo via generalised _uk_city3 (title param; UK-specific helper wording neutralised), original city copy, honest no-local-office FAQ (Orlando + Islamabad), cost scoped/no invented prices, plans compare /local-seo-pricing-p1/. Generated hero images all 5 (loc3-<city>-hero.webp, q68, 1400w); growth sections reuse generic skyline images with honest generic alt. Sitemap 264->269. Next: R-472.
