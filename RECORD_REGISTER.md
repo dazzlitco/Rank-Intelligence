@@ -2387,3 +2387,6 @@ Maintained by: Muse, for the user
 
 ### R-467 — 2026-12-17 — Wave 4 batch 7 services (last services)
 - Validated US: webflow development services 390/KD6, wix development services 170/KD15, shopify migration services 880/KD18, digital marketing services 33.1K/KD50 (hub already exact). H1s aligned webflow/wix/shopify-migration. ALL service pages now optimised. Next: R-468 (pricing pattern).
+
+### R-468 — 2026-12-18 — Wave 4 pricing pattern pass complete
+- Validated US: seo pricing 8.1K/KD50, local seo pricing 2.4K/KD31, seo audit pricing 480/KD18, ecommerce seo pricing 390/KD14, amazon seo pricing 110/KD2, enterprise seo pricing 320/KD31, app store optimization pricing 90/KD28, conversion rate optimization pricing 140/KD27, content writing pricing 40/KD14; youtube seo/marketing pricing = no data in Semrush at present. All pricing titles/H1s already exact-match pattern — no edits needed. Next: R-469 (case-study link pass).
