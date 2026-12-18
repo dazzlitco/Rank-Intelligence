@@ -2393,3 +2393,7 @@ Maintained by: Muse, for the user
 
 ### R-469 — 2026-12-18 — Wave 4 case-study internal-link pass
 - Audit: 18 case pages linked only to case indexes/related cases, no money-page contextual links. Added "Services behind this result" block per case mapping documented service (+industry where relevant) to service/industry pages. All 18 rebuilt. Next: R-470 (new locations).
+
+### R-470 — 2026-12-18 — Wave 4 new UK location pages (5 built)
+- Validated Semrush UK 2026-12-18: seo company leeds 1.3K/KD25, edinburgh 880/KD26, bristol 880/KD16, glasgow 1.0K/KD19, manchester 1.9K/KD41.
+- Built /location/uk-leeds-seo/, uk-edinburgh-seo, uk-bristol-seo, uk-glasgow-seo, uk-manchester-seo mirroring London structure (data-driven _uk_city3 in pages_locations3.py), original city copy, honest no-local-office FAQ (Orlando + Islamabad), cost FAQ scoped/no invented prices. Generated hero images all 5 + growth Leeds/Edinburgh; Bristol/Glasgow/Manchester growth sections reuse generic skyline images with honest generic alt text. Sitemap 259->264. Next: R-471.
