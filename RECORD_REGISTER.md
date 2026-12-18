@@ -2381,3 +2381,6 @@ Maintained by: Muse, for the user
 
 ### R-465 — 2026-12-17 — Wave 4 batch 5 services (5 pages)
 - Validated US: website redesign services 3.6K/KD19, website maintenance services 4.4K/KD23, website migration services 1.3K/KD25, logo design services 5.4K/KD67, ecommerce development services 2.4K/KD31. Titles exact; H1s carry full phrase. Next: R-466.
+
+### R-466 — 2026-12-17 — Wave 4 batch 6 services (5 pages)
+- Validated US: ecommerce migration services 720/KD10, shopify development services 2.9K/KD12, magento development services 1.6K/KD25, woocommerce development services 1.6K/KD31, wordpress development services 2.9K/KD25. Titles exact; H1s carry full phrase. Next: R-467 (webflow/wix/shopify-migration + digital marketing hub).
