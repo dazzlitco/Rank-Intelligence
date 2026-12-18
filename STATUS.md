@@ -1,3 +1,6 @@
+## Latest — R-475 (2026-12-18): Link Building mini-site Tier 1 COMPLETE
+/link-building/ homepage redesigned (new mini header/megamenu, main footer, lead form), all 24 Tier 1 pages live under /link-building/<slug>/, sitemap 297. STOPPED before Tier 2 per user pacing (one tier at a time, ask first). Remaining: Tier 2 (27), Tier 3 niches/PR/home-services/countries, White Label Link Building main-site page after mini-site, blog backlog.
+
 ## Latest — R-474 (2026-12-18): Site-wide footer positioning sweep COMPLETE
 Footer blurb "premier digital marketing agency" -> "premier search marketing agency" across all 263 remaining pages (homepage/core done R-473); old phrase 0 site-wide, live sample verified across service/location/tools/industry/blog/case families. Positioning: SEO/Search Marketing Agency only. Sitemap 273. Wave 4 + homepage/core optimisation complete. Remaining: blog backlog (~35 topics) on user word. Lead flows: RI + Dazzle Commerce verified; five sites code-wired, awaiting user env vars + frontend decision.
 
