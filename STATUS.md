@@ -1,3 +1,6 @@
+## Latest — R-476 (2026-12-18): Link Building mini-site Tier 2 COMPLETE
+All 27 Tier 2 pages live under /link-building/<slug>/ (51 subpages + homepage), megamenu expanded (Niches column added), homepage/Tier 1 rebuilt with new menu, sitemap 324. STOPPED before Tier 3 per user pacing (one tier at a time, ask first). Remaining: Tier 3 niches/PR variants/home-services/countries (light), White Label Link Building main-site page after mini-site, blog backlog.
+
 ## Latest — R-475 (2026-12-18): Link Building mini-site Tier 1 COMPLETE
 /link-building/ homepage redesigned (new mini header/megamenu, main footer, lead form), all 24 Tier 1 pages live under /link-building/<slug>/, sitemap 297. STOPPED before Tier 2 per user pacing (one tier at a time, ask first). Remaining: Tier 2 (27), Tier 3 niches/PR/home-services/countries, White Label Link Building main-site page after mini-site, blog backlog.
 
