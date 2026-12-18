@@ -1,3 +1,6 @@
+## Latest — R-473 (2026-12-18): Homepage copy + core pages optimised
+Homepage body copy aligned to "search marketing agency" (1.9K/KD37) + "ai seo agency" (5.4K/KD42), design/title untouched; positioning: SEO/Search Marketing Agency, never "digital marketing agency" (footer blurb fixed in tpl-footer.html + homepage/core pages; ~262 other pages still carry old footer pending a site-wide sweep decision). Core titles/H1s aligned: seo team KD5, free seo consultation KD12, seo testimonials, seo clients, seo case studies, seo awards, seo careers, seo demo (light). Sitemap 273. Remaining: blog backlog (~35 topics) and footer sweep, both on user word. Lead flows: RI + Dazzle Commerce verified; five sites code-wired, awaiting user env vars + frontend decision.
+
 ## Latest — R-472 (2026-12-18): WAVE 4 COMPLETE
 Services all optimised (R-461–R-467), pricing pattern (R-468), case-study internal-link pass (R-469), new locations UK 5 (R-470) + Sydney/Singapore/Dubai/Abu Dhabi/Toronto (R-471) + Calgary/Vancouver and new service pages /woocommerce-seo-services/ + /google-business-profile-optimization-services/ (R-472). Sitemap 273 URLs. Wave 1–3 complete earlier. Remaining: blog backlog (~35 topics) on user word. Lead flows: RI + Dazzle Commerce verified; five sites code-wired, awaiting user env vars + frontend decision.
 
