@@ -2372,3 +2372,6 @@ Maintained by: Muse, for the user
 
 ### R-462 — 2026-12-17 — Wave 4 batch 2 services (5 pages)
 - Validated US: blogger outreach services 1.3K/KD33, on page seo services 3.6K/KD22, mobile seo services 1.6K/KD24, core web vitals optimization services 110/KD18, website speed optimization services 480/KD22. Titles exact; H1s carry full phrase. Next: R-463.
+
+### R-463 — 2026-12-17 — Wave 4 batch 3 services (5 pages)
+- Validated US: seo penalty recovery 70/KD13, seo contract staffing + white label variant = no data in Semrush at present (light alignment only, already exact), seo agency for manufacturing 480/KD21 CPC $82.68, financial content writing services 30 (variant 40), ecommerce content writing services 90/KD15. H1s aligned on manufacturing/BFSI/ecommerce-content. Next: R-464.
