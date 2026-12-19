@@ -2433,3 +2433,6 @@ Evening QA found /link-building/ and /link-building/link-building-agency/ sharin
 
 ### R-479 — Link Building mini-site Tier 3 complete (2026-12-18)
 89 light pages built under /link-building/<slug>/: 11 PR variants, 44 niches/platform/service, 12 home services, 3 citations/wiki, 20 countries (incl. European). Megamenu expanded to 7 panels (Countries added; Home Services under Resources), 147 menu links, zero dead links, one H1 each, no stray CSS, no duplicate titles. Homepage cards capped at Tier 1+2 (51); menu covers all 140 mini pages. Grey niches factual/compliance-aware. Sitemap 324 → 413. Mini-site complete; White Label Link Building for Agencies (main site) is next programme step, not built in this run.
+
+### R-480 — White Label Link Building for Agencies (2026-12-18)
+Main-site page /white-label-link-building/ built (white label link building US 1.3K/KD9 CPC $10.29, Semrush 2026-12-18): batch6 dict + build_wllb3 in pages_services3.py, SERVICE_SLUGS updated, plans features-only, generated hero svc3-wllb-hero.webp, cross-links to mini-site guest posting/niche edits/digital PR and /white-label-seo-services/ (which now links back). Sitemap 413→414. Pushed, live verified.
