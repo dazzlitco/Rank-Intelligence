@@ -1,4 +1,4 @@
-## Latest — R-486 (2026-12-19): 16 new main pages + SEO Glossary (107 terms) + 6 mini pages, megamenu propagated to all 173 mini pages, hubs linked, orphans 0, sitemap 508. Skipped none. Next: on user word.
+## Latest — R-487 page weight externalised, median HTML 218KB (was 2.35MB), sitemap 508.
 
 ## Latest — R-485 (2026-12-18): 8 new mini-site pages (HARO Alternatives, Source of Sources, Podcast Guesting, Conference, Sponsorship, Crunchbase, LinkedIn, Substack), megamenu expanded, sitemap 485. Lead wiring + deferred content parked on user word. Next: blog/resources on user word.
 
