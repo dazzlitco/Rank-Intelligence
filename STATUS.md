@@ -1,3 +1,5 @@
+## Latest — R-490 alt text: 8,092 empty alts filled, 0 remaining, sitemap 508.
+
 ## Latest — R-489 Service schema on 387 service pages (was 122), sitemap 508.
 
 ## Latest — R-488 BreadcrumbList schema on 507/507 non-home pages, sitemap 508.

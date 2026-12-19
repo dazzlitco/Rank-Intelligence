@@ -2463,3 +2463,6 @@ BreadcrumbList JSON-LD added to all 507 non-homepage sitemap pages (Home > secti
 
 ### R-489 — Service schema extended to all service pages (2026-12-19)
 Service JSON-LD was on 122 pages; added to 265 more (link-building mini 172, location 45, industries 26, pricing/plan/package 15, flagship/hubs/USA 7) = 387 service pages total. Excluded core/tools/blog/case/clients/legal/news/glossary (120 pages). build_core._schema_block condition extended; script build/apply_service_schema.py idempotent. Sitemap 508.
+
+### R-490 — Alt text filled site-wide (2026-12-19)
+8,092 empty img alts filled, 0 remaining (53,203 imgs total): 8,070 testimonial reviewer portraits alt="<Reviewer Name>" derived from adjacent name/role markup, 22 company logos alt="<Company> logo" derived from adjacent role. No decorative role=presentation needed. Script build/apply_alt_text.py idempotent reapply after rebuilds. Sitemap 508.
