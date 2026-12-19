@@ -1,3 +1,5 @@
+## Latest — R-488 BreadcrumbList schema on 507/507 non-home pages, sitemap 508.
+
 ## Latest — R-487 page weight externalised, median HTML 218KB (was 2.35MB), sitemap 508.
 
 ## Latest — R-485 (2026-12-18): 8 new mini-site pages (HARO Alternatives, Source of Sources, Podcast Guesting, Conference, Sponsorship, Crunchbase, LinkedIn, Substack), megamenu expanded, sitemap 485. Lead wiring + deferred content parked on user word. Next: blog/resources on user word.

@@ -2457,3 +2457,6 @@ Built locally then integrated/pushed: 16 batch9 main pages (website-copywriting-
 
 ### R-487 — Page weight externalisation (2026-12-19)
 Binary push route tested: GitHub MCP create_or_update_file stores base64 literally (not binary); push-files text-only. Route used: 504 unique data-URI WebP images externalised to cacheable /assets/img/<md5>.svg wrappers (static text, intrinsic dimensions, renders in img/CSS) with _headers immutable 1-year cache. 55,851 occurrences replaced across 509 HTML files. Median HTML 2,349,808 -> 218,228 bytes (-91%), max 3,187,519 -> 233,415. Script build/externalise_images.py idempotent — reapply after rebuilds (builders still emit data URIs). Test files removed.
+
+### R-488 — BreadcrumbList schema site-wide (2026-12-19)
+BreadcrumbList JSON-LD added to all 507 non-homepage sitemap pages (Home > section parent where it exists in sitemap > page title), valid JSON-LD in head, verified positions/URLs. build_core._schema_block now emits breadcrumb for future builds; script build/apply_breadcrumb.py idempotent reapply after rebuilds. Sitemap unchanged 508.
