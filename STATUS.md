@@ -1,3 +1,5 @@
+## Latest — R-489 Service schema on 387 service pages (was 122), sitemap 508.
+
 ## Latest — R-488 BreadcrumbList schema on 507/507 non-home pages, sitemap 508.
 
 ## Latest — R-487 page weight externalised, median HTML 218KB (was 2.35MB), sitemap 508.

@@ -2460,3 +2460,6 @@ Binary push route tested: GitHub MCP create_or_update_file stores base64 literal
 
 ### R-488 — BreadcrumbList schema site-wide (2026-12-19)
 BreadcrumbList JSON-LD added to all 507 non-homepage sitemap pages (Home > section parent where it exists in sitemap > page title), valid JSON-LD in head, verified positions/URLs. build_core._schema_block now emits breadcrumb for future builds; script build/apply_breadcrumb.py idempotent reapply after rebuilds. Sitemap unchanged 508.
+
+### R-489 — Service schema extended to all service pages (2026-12-19)
+Service JSON-LD was on 122 pages; added to 265 more (link-building mini 172, location 45, industries 26, pricing/plan/package 15, flagship/hubs/USA 7) = 387 service pages total. Excluded core/tools/blog/case/clients/legal/news/glossary (120 pages). build_core._schema_block condition extended; script build/apply_service_schema.py idempotent. Sitemap 508.
