@@ -1,3 +1,5 @@
+## Latest — R-491 tap targets 40-44px nav/footer/mobile, rendered 375px clean, sitemap 508.
+
 ## Latest — R-490 alt text: 8,092 empty alts filled, 0 remaining, sitemap 508.
 
 ## Latest — R-489 Service schema on 387 service pages (was 122), sitemap 508.

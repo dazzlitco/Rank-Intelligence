@@ -2466,3 +2466,6 @@ Service JSON-LD was on 122 pages; added to 265 more (link-building mini 172, loc
 
 ### R-490 — Alt text filled site-wide (2026-12-19)
 8,092 empty img alts filled, 0 remaining (53,203 imgs total): 8,070 testimonial reviewer portraits alt="<Reviewer Name>" derived from adjacent name/role markup, 22 company logos alt="<Company> logo" derived from adjacent role. No decorative role=presentation needed. Script build/apply_alt_text.py idempotent reapply after rebuilds. Sitemap 508.
+
+### R-491 — Tap targets nav/footer/mobile (2026-12-19)
+CSS block (tpl-style.html + applied to 511 HTML files via build/apply_tap_targets.py idempotent): topbar links min-height 40px; nav toplinks/bookcall 44px; footer column + footer-bar links inline-flex min-height 44px; social chips 38→44px; megamenu column links 44px at ≤1200px (burger already 44px). Rendered headless Chrome 375px: footer/fbar/social/megacol/burger 44px, topbar 40px, toplink 47px, scrollWidth 360 (no overflow); 1280px no overflow. Sitemap 508.
