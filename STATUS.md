@@ -1,3 +1,6 @@
+## Latest — R-479 (2026-12-18): Link Building mini-site Tier 3 COMPLETE — mini-site done
+89 light pages (PR variants, niches, home services, citations/wiki, 20 countries), megamenu 7 panels/147 links, sitemap 413. Next: White Label Link Building for Agencies on main site (not yet built); blog backlog parked.
+
 ## Latest — R-477 (2026-12-18): Link Building mini-site header/megamenu redesign + title
 Homepage title now "Link Building Agency | Rank Intelligence" (H1 kept). Header/megamenu rebuilt like main site: 6 full-width dynamic panels, per-link SVG icons, animated featured-card motifs (CSS-only, reduced-motion safe), checkmark strips, mobile burger. All 52 mini pages rebuilt/repushed, zero dead links, sitemap 324. STOPPED before Tier 3 per user pacing. Remaining: Tier 3, White Label Link Building main-site page, blog backlog.
 

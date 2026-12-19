@@ -2430,3 +2430,6 @@ User direction: mini-site title "Link Building Agency | Rank Intelligence", head
 
 ### R-478 — Duplicate title fix (2026-12-18)
 Evening QA found /link-building/ and /link-building/link-building-agency/ sharing title "Link Building Agency | Rank Intelligence" after R-477 homepage retitle. User approved retitle: subpage now "Link Building Agency Services | Rank Intelligence" (builder data + rebuilt page pushed, live verified).
+
+### R-479 — Link Building mini-site Tier 3 complete (2026-12-18)
+89 light pages built under /link-building/<slug>/: 11 PR variants, 44 niches/platform/service, 12 home services, 3 citations/wiki, 20 countries (incl. European). Megamenu expanded to 7 panels (Countries added; Home Services under Resources), 147 menu links, zero dead links, one H1 each, no stray CSS, no duplicate titles. Homepage cards capped at Tier 1+2 (51); menu covers all 140 mini pages. Grey niches factual/compliance-aware. Sitemap 324 → 413. Mini-site complete; White Label Link Building for Agencies (main site) is next programme step, not built in this run.
