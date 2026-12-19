@@ -1,4 +1,6 @@
-## Latest — R-480 (2026-12-18): White Label Link Building for Agencies LIVE
+## Latest — R-481 (2026-12-18): 25 new main-site service pages built, sitemap 439. Skipped on-page (exists) + blog-writing (content-writing-services targets phrase). Next: remaining plan pages/blog on user word.
+
+## Previous — R-480 (2026-12-18): White Label Link Building for Agencies LIVE
 Main-site /white-label-link-building/ (1.3K/KD9), sitemap 414. Mini-site complete (140 pages + homepage). Next: blog backlog (parked, user word).
 
 ## Latest — R-479 (2026-12-18): Link Building mini-site Tier 3 COMPLETE — mini-site done
