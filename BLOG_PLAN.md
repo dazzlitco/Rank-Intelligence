@@ -3,7 +3,7 @@
 **Date:** 2026-12-12 · Built from informational/question keywords in KEYWORD_PLAN.md Batches 1–5. Every target below has a real Semrush volume/KD (US unless marked). The blog currently has zero articles — this plan creates them as real pages under /blog/<slug>/.
 
 ## Article spec (every post)
-- 1,500–2,500 words, original writing, one primary keyword in title/H1/intro (low-KD phrasing).
+- STANDING RULE (user, 2026-12-19): every article must not be shorter than the top competitor articles or lower quality. Before writing, check competitor word counts for the topic; target at least the top guide depth (typically 2,200–2,800+ words), original writing, graphics/tables/FAQ, one primary keyword in title/H1/intro (low-KD phrasing).
 - Structure: direct answer up top → sections with H2s matching sub-questions → FAQ block (feeds FAQPage schema automatically) → CTA to the money page + lead form.
 - Internal links: 1 up to the cluster money page, 2–3 across to sibling articles/services, 1 to a relevant tool or case study.
 - Author: "Rank Intelligence Team" (no invented person). Article schema + OG tags via the standard builder. Blog index updated with each publish; sitemap +1 URL per article.

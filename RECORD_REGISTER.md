@@ -2469,3 +2469,7 @@ Service JSON-LD was on 122 pages; added to 265 more (link-building mini 172, loc
 
 ### R-491 — Tap targets nav/footer/mobile (2026-12-19)
 CSS block (tpl-style.html + applied to 511 HTML files via build/apply_tap_targets.py idempotent): topbar links min-height 40px; nav toplinks/bookcall 44px; footer column + footer-bar links inline-flex min-height 44px; social chips 38→44px; megamenu column links 44px at ≤1200px (burger already 44px). Rendered headless Chrome 375px: footer/fbar/social/megacol/burger 44px, topbar 40px, toplink 47px, scrollWidth 360 (no overflow); 1280px no overflow. Sitemap 508.
+
+### R-492 — Blog article: Free Website SEO Audit (2026-12-19)
+Published /blog/free-website-seo-audit/ (free website seo audit 2,400/KD3 Semrush US), user-approved sample expanded to 2,427 words after competitor check (ranking guides ~2,789-3,663 words; original 1,179-word draft judged thin). 5 generated graphics externalised to /assets, comparison table, FAQ, internal links to /seo-audit/, /technical-seo-services/, /seo-migration-services/, /tools/. Blog index updated, sitemap 508->509.
+STANDING BLOG RULE (user, 2026-12-19): every next article must not be less than top competitor articles in length or lower quality — check competitor word counts per topic before writing, target >= top guide depth (typically 2,200-2,800+ words), original, graphics/tables/FAQ. Recorded in BLOG_PLAN.md article spec.
