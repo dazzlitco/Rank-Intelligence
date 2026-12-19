@@ -2473,3 +2473,6 @@ CSS block (tpl-style.html + applied to 511 HTML files via build/apply_tap_target
 ### R-492 — Blog article: Free Website SEO Audit (2026-12-19)
 Published /blog/free-website-seo-audit/ (free website seo audit 2,400/KD3 Semrush US), user-approved sample expanded to 2,427 words after competitor check (ranking guides ~2,789-3,663 words; original 1,179-word draft judged thin). 5 generated graphics externalised to /assets, comparison table, FAQ, internal links to /seo-audit/, /technical-seo-services/, /seo-migration-services/, /tools/. Blog index updated, sitemap 508->509.
 STANDING BLOG RULE (user, 2026-12-19): every next article must not be less than top competitor articles in length or lower quality — check competitor word counts per topic before writing, target >= top guide depth (typically 2,200-2,800+ words), original, graphics/tables/FAQ. Recorded in BLOG_PLAN.md article spec.
+
+### R-493 — Reciprocal blog inbound links (2026-12-19)
+Contextual links to /blog/free-website-seo-audit/ added from /seo-audit/, /technical-seo-services/, /tools/, /seo-migration-services/. Pushed, live verified.
